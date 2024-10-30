@@ -1,5 +1,3 @@
-# Practical application to computer simulation modeling physical phenomenon
-
 ## Traffic Flow Simulations
 
 ## Weather Forecasting
