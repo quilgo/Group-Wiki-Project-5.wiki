@@ -30,6 +30,7 @@ Vectors and matrices are the bread and butter of computer graphics. They help wi
 The cool blend of math and tech doesn’t just make movies look good; it keeps us glued to the screen. As technology evolves, the math behind it gets even more intriguing, shaping the future of filmmaking. Can’t wait to see where it takes us next!
 
 References
+
 "Mathematics for Computer Graphics"
 Author: John Vince
 Edition: Often has multiple editions; latest might be 5th
