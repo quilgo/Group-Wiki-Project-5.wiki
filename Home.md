@@ -1,3 +1,3 @@
 Welcome to Group 5's WIKI project.
 
-The topics that will be explained in this wiki project start from 1990 to the present day. The topics we will be talking about are the mathematics that are used for modern-day entertainment like movies, video games, etc. For example, how is math involved in modern-day technology that allows us to have physics in video games.
+In this wiki project, we explore the transformative role of mathematics from 1990 to the present, revealing how it powers the heart-pounding visuals and complex, responsive environments in modern entertainment like movies and TV shows. We delve into how mathematical principles and algorithms animate virtual worlds and create the mind-bending special effects that make the fantastical elements of movies and games seem real.
