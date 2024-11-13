@@ -32,20 +32,20 @@ The cool blend of math and tech doesn’t just make movies look good; it keeps u
 References
 
 "Mathematics for Computer Graphics"
-Author: John Vince
-Edition: Often has multiple editions; latest might be 5th
-Year: Latest editions around 2017 (for the 5th edition)
+* Author: John Vince
+* Edition: Often has multiple editions; latest might be 5th
+* Year: Latest editions around 2017 (for the 5th edition)
 
 "The Art and Science of Digital Compositing"
-Author: Ron Brinkmann
-Edition: 2nd edition
-Year: 2008
+* Author: Ron Brinkmann
+* Edition: 2nd edition
+* Year: 2008
 
 "Fundamentals of Computer Graphics"
-Authors: Peter Shirley, et al. (including Steve Marschner as one of the authors in later editions)
-Edition: The book has multiple editions; the 4th edition was published around 2016
+* Authors: Peter Shirley, et al. (including Steve Marschner as one of the authors in later editions)
+* Edition: The book has multiple editions; the 4th edition was published around 2016
 
 "The VES Handbook of Visual Effects: Industry Standard VFX Practices and Procedures"
-Authors: Jeffrey A. Okun and Susan Zwerman
-Edition: Various editions; ensure the latest edition is used, possibly the 3rd
-Year: Latest editions around 2020 or 2021
+* Authors: Jeffrey A. Okun and Susan Zwerman
+* Edition: Various editions; ensure the latest edition is used, possibly the 3rd
+* Year: Latest editions around 2020 or 2021
