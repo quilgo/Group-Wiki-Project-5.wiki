@@ -9,5 +9,4 @@ This is a 2D game made in 1985. If we put a XY-plane over how Mario moves (like 
 
 ## Math in 3D Video Games
 ## Math in Virtual Reality
-## What the future holds
 ## Conclusion
