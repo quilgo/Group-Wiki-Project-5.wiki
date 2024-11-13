@@ -30,7 +30,21 @@ Vectors and matrices are the bread and butter of computer graphics. They help wi
 The cool blend of math and tech doesn’t just make movies look good; it keeps us glued to the screen. As technology evolves, the math behind it gets even more intriguing, shaping the future of filmmaking. Can’t wait to see where it takes us next!
 
 References
-Shirley, P., et al. (2016). Fundamentals of Computer Graphics. CRC Press.
-Brinkmann, R. (2008). The Art and Science of Digital Compositing. Elsevier.
-Okun, J. A., & Zwerman, S. (2021). The VES Handbook of Visual Effects. Routledge.
-Vince, J. (2017). Mathematics for Computer Graphics. Springer.
+"Mathematics for Computer Graphics"
+Author: John Vince
+Edition: Often has multiple editions; latest might be 5th
+Year: Latest editions around 2017 (for the 5th edition)
+
+"The Art and Science of Digital Compositing"
+Author: Ron Brinkmann
+Edition: 2nd edition
+Year: 2008
+
+"Fundamentals of Computer Graphics"
+Authors: Peter Shirley, et al. (including Steve Marschner as one of the authors in later editions)
+Edition: The book has multiple editions; the 4th edition was published around 2016
+
+"The VES Handbook of Visual Effects: Industry Standard VFX Practices and Procedures"
+Authors: Jeffrey A. Okun and Susan Zwerman
+Edition: Various editions; ensure the latest edition is used, possibly the 3rd
+Year: Latest editions around 2020 or 2021
