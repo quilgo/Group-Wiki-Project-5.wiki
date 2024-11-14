@@ -35,7 +35,7 @@ Blending modes are like the recipes for deciding how to mix different layers bas
 
 ![](https://www.dreamstale.com/wp-content/uploads/2014/03/blending-mode-examples-large.jpg)
 
-Dreamstale. (n.d.). Layer blending modes in Photoshop. Retrieved October 10, 2023, from https://www.dreamstale.com/layer-blending-modes-in-photoshop/
+(Dreamstale. (n.d.). Layer blending modes in Photoshop. Retrieved October 10, 2023, from https://www.dreamstale.com/layer-blending-modes-in-photoshop/)
 
 A. Multiply:
 Mathematical Operation: The color values of the two layers are multiplied pixel by pixel and then scaled down by dividing by the maximum possible value (typically 255 for 8-bit images) to keep within the valid range. 
@@ -81,6 +81,27 @@ Jeffrey A. Okun and Susan Zwerman’s "The VES Handbook of Visual Effects" dives
 
 * Projective Geometry
 Projective geometry is key in visual effects. It helps mimic the real camera’s view in the CGI world, making sure everything lines up just right.
+
+![](https://cdn.britannica.com/99/73399-004-2EF09A78/drawing-sight-lines-image-perspective-experimenters-reality.jpg?w=300)
+
+(Encyclopedia Britannica, Inc. (2002). [Drawing of sight lines in perspective experimenters' reality]. Retrieved from https://www.britannica.com/science/projective-geometry)
+
+A. Projection Point (PP):
+Represents the viewer's point of view or camera. It's where sight lines originate, determining how objects are viewed from a particular perspective.
+
+B. Projection Plane (PP):
+A flat surface where the three-dimensional scene is projected and viewed. This plane helps translate 3D coordinates into 2D while maintaining a sense of depth through techniques like foreshortening.
+
+C. Sight Lines:
+Lines from the eye or camera to the object and then to the projection plane. These lines help calculate the two-dimensional representation of 3D objects, preserving depth and perspective.
+
+How this applies to visual effects, these projective geometry principles help artists craft realistic scenes. 
+
+**Realistic Depth:** by adjusting sight lines, artists can change perceived depth, essential for creating depth illusions in confined spaces.
+
+**Camera Simulation:** Virtual cameras in VFX apply these principles to replicate real-world camera behaviors, ensuring digital scenes look natural.
+
+**CGI Integration with Live Action: **These principles guarantee that CGI elements maintain consistent perspectives with live-action footage, ensuring smooth integration by aligning vanishing points and scales.
 
 ## 4. Math in Computer Graphics
 John Vince’s "Mathematics for Computer Graphics" is a treasure trove of the math you need for graphics work. He covers the basics like vectors, which are essential for moving objects around in 3D space, and matrices, which help transform these objects (Vince, 2017).
