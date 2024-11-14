@@ -9,7 +9,7 @@ So, computer graphics are super important in movies, and they’re all about mat
 Ray tracing is a way to make images look incredibly lifelike with effects like reflections and shadows. It’s like tracing the journey of light rays in the digital world to figure out the right color for each pixel.
 
 
-![Figure 1: Ray Tracing Basics](https://developer.nvidia.com/discover/ray-tracing)
+![(Figure 1: Ray Tracing Basics)](https://d29g4g2dyqv443.cloudfront.net/sites/default/files/pictures/2018/RayTracing/ray-tracing-image-1.jpg)
 
 
 ## 2. How Digital Compositing Works
