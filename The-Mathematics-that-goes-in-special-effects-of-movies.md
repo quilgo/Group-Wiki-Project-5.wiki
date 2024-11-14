@@ -8,6 +8,10 @@ So, computer graphics are super important in movies, and they’re all about mat
 * Ray Tracing
 Ray tracing is a way to make images look incredibly lifelike with effects like reflections and shadows. It’s like tracing the journey of light rays in the digital world to figure out the right color for each pixel.
 
+
+![Figure 1: Ray Tracing Basics](https://developer.nvidia.com/discover/ray-tracing)
+
+
 ## 2. How Digital Compositing Works
 In Ron Brinkmann's "The Art and Science of Digital Compositing," we learn how filmmakers blend different visuals into a single shot. This process tweaks pixel values using algebra and calculus to pull off effects like creating shadows or making objects appear translucent. Brinkmann explains that mixing these layers smoothly involves math functions like adding and multiplying pixel values (Brinkmann, 2008).
 
@@ -48,3 +52,4 @@ The cool blend of math and tech doesn’t just make movies look good; it keeps u
 * Authors: Jeffrey A. Okun and Susan Zwerman
 * Edition: Various editions; ensure the latest edition is used, possibly the 3rd
 * Year: Latest editions around 2020 or 2021
+***
