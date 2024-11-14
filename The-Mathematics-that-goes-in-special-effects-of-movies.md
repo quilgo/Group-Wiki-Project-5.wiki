@@ -111,7 +111,7 @@ Vectors and matrices are the bread and butter of computer graphics. They help wi
 
 ![](https://vitaminac.github.io/Matrices-in-Computer-Graphics/Projecting.png)
 
-https://vitaminac.github.io/Matrices-in-Computer-Graphics/scaling-2D.png
+![](https://vitaminac.github.io/Matrices-in-Computer-Graphics/scaling-2D.png)
 
 # Conclusion
 The cool blend of math and tech doesn’t just make movies look good; it keeps us glued to the screen. As technology evolves, the math behind it gets even more intriguing, shaping the future of filmmaking. Can’t wait to see where it takes us next!
