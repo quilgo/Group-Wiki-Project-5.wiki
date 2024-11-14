@@ -13,18 +13,18 @@ Ray tracing is a way to make images look incredibly lifelike with effects like r
 
 (NVIDIA. (n.d.). Discover ray tracing. Retrieved October 10, 2023, from https://developer.nvidia.com/discover/ray-tracing)
 
-1. Vector Mathematics:
+A. Vector Mathematics:
 Ray Representation: Light rays are represented as vectors extending from a point (usually a camera) into the scene, described by the equation R(t) = O + tD. Here, O is the ray's origin, D is its direction, and t is a scalar that moves along the ray.
 
-2. Intersection Calculations:
+B. Intersection Calculations:
 Geometry Interactions: To find where a ray intersects with objects like spheres, we solve equations like (P-C)·(P-C) - r^2 = 0, where P is a point on the ray, C is the sphere’s center, r is its radius, and · denotes the dot product.
 Color and Lighting Calculations:
 
-3. Shadow Rays:
+C. Shadow Rays:
 The diagram shows a shadow ray checking if a point is shadowed or lit. A ray is cast from the intersection point to the light source; if it’s blocked by another object, the point remains in shadow.
 Recursive Ray Tracing:
 
-4. Reflection and Refraction:
+D. Reflection and Refraction:
 Rays can also reflect or refract at points of contact, governed by the laws of reflection and Snell's law. These secondary rays are calculated using the incident angle and the surface normal.
 
 ## 2. How Digital Compositing Works
@@ -32,6 +32,37 @@ In Ron Brinkmann's "The Art and Science of Digital Compositing," we learn how fi
 
 * Blending Modes
 Blending modes are like the recipes for deciding how to mix different layers based on math operations like multiply (for making shadows) and screen (for adding highlights).
+
+![](https://www.dreamstale.com/wp-content/uploads/2014/03/blending-mode-examples-large.jpg)
+
+Dreamstale. (n.d.). Layer blending modes in Photoshop. Retrieved October 10, 2023, from https://www.dreamstale.com/layer-blending-modes-in-photoshop/
+
+A. Multiply:
+Mathematical Operation: The color values of the two layers are multiplied pixel by pixel and then scaled down by dividing by the maximum possible value (typically 255 for 8-bit images) to keep within the valid range. 
+Formula: Result = (TopPixel x BottomPixel)/255. 
+Effect: This mode darkens the image because multiplying two color values (which are always less than 1) results in a smaller value.
+
+B. Screen
+Mathematical Operation: This mode is essentially the inverse of multiply. It calculates the new pixel value by adding the inverse of the pixel colors of the two layers.
+Formula: Result = 1 - ((1 - TopPixel) x (1 - BottomPixel))
+Effect: This mode lightens the image, as it produces a higher value unless both pixels are black.
+
+C. Overlay
+Mathematical Operation: Overlay combines Multiply and Screen blend modes. The formula depends on the bottom layer’s color value.
+Formula: If Bottom Pixel <= 0.5,then Result = 2 x TopPixel x BottomPixel or If Bottom Pixel > 0.5,then Result = 1 - 2 x (1 - TopPixel) x (1 - BottomPixel)
+Effect: This mode either multiplies or screens colors, depending on the base color, leading to an increase in contrast.
+
+D. Difference
+Mathematical Operation: The Difference mode subtracts the bottom layer from the top layer or vice versa, to always get a positive value.
+Formula: Result = [TopPixel - BottomPixel] 
+Effect: This mode is useful for creating abstract art by highlighting differences between layers.
+
+F. Hue, Saturation, Color, Luminosity
+These modes are a bit more complex as they involve converting the color values into a different color space (like HSL—Hue, Saturation, Luminosity) and then combining components of the top and bottom layers differently:
+Hue: Takes the hue of the top layer and the saturation and luminosity of the bottom layer.
+Saturation: Takes the saturation of the top layer with the hue and luminosity from the bottom layer.
+Color: Combines the hue and saturation of the top layer with the luminosity of the bottom layer.
+Luminosity: Takes the luminosity of the top layer and combines it with the hue and saturation of the bottom layer.
 
 ## 3. Making Visual Effects
 Jeffrey A. Okun and Susan Zwerman’s "The VES Handbook of Visual Effects" dives into the complex planning and math that create visual effects. They talk about using projective geometry for tracking camera movements, ensuring that digital elements match up perfectly with live-action footage. Also, they mention using hefty physics equations to simulate natural phenomena like water and fire realistically (Okun & Zwerman, 2021).
