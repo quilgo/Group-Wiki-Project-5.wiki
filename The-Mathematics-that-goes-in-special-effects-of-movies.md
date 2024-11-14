@@ -13,6 +13,18 @@ Ray tracing is a way to make images look incredibly lifelike with effects like r
 
 (NVIDIA. (n.d.). Discover ray tracing. Retrieved October 10, 2023, from https://developer.nvidia.com/discover/ray-tracing)
 
+Vector Mathematics:
+
+Ray Representation: Light rays are represented as vectors extending from a point (usually a camera) into the scene, described by the equation R(t) = O + tD. Here, O is the ray's origin, D is its direction, and t is a scalar that moves along the ray.
+Intersection Calculations:
+
+Geometry Interactions: To find where a ray intersects with objects like spheres, we solve equations like (P-C)·(P-C) - r^2 = 0, where P is a point on the ray, C is the sphere’s center, r is its radius, and · denotes the dot product.
+Color and Lighting Calculations:
+
+Shadow Rays: The diagram shows a shadow ray checking if a point is shadowed or lit. A ray is cast from the intersection point to the light source; if it’s blocked by another object, the point remains in shadow.
+Recursive Ray Tracing:
+
+Reflection and Refraction: Rays can also reflect or refract at points of contact, governed by the laws of reflection and Snell's law. These secondary rays are calculated using the incident angle and the surface normal.
 
 ## 2. How Digital Compositing Works
 In Ron Brinkmann's "The Art and Science of Digital Compositing," we learn how filmmakers blend different visuals into a single shot. This process tweaks pixel values using algebra and calculus to pull off effects like creating shadows or making objects appear translucent. Brinkmann explains that mixing these layers smoothly involves math functions like adding and multiplying pixel values (Brinkmann, 2008).
