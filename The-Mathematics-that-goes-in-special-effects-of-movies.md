@@ -40,40 +40,40 @@ Dreamstale. (n.d.). Layer blending modes in Photoshop. Retrieved October 10, 202
 A. Multiply:
 Mathematical Operation: The color values of the two layers are multiplied pixel by pixel and then scaled down by dividing by the maximum possible value (typically 255 for 8-bit images) to keep within the valid range. 
 
-Formula: Result = (TopPixel x BottomPixel)/255. 
+**Formula:** Result = (TopPixel x BottomPixel)/255. 
 
-Effect: This mode darkens the image because multiplying two color values (which are always less than 1) results in a smaller value.
+**Effect:** This mode darkens the image because multiplying two color values (which are always less than 1) results in a smaller value.
 
 B. Screen
 Mathematical Operation: This mode is essentially the inverse of multiply. It calculates the new pixel value by adding the inverse of the pixel colors of the two layers.
 
-Formula: Result = 1 - ((1 - TopPixel) x (1 - BottomPixel))
+**Formula:** Result = 1 - ((1 - TopPixel) x (1 - BottomPixel))
 
-Effect: This mode lightens the image, as it produces a higher value unless both pixels are black.
+**Effect:** This mode lightens the image, as it produces a higher value unless both pixels are black.
 
 C. Overlay
 Mathematical Operation: Overlay combines Multiply and Screen blend modes. The formula depends on the bottom layer’s color value.
 
-Formula: If Bottom Pixel <= 0.5,then Result = 2 x TopPixel x BottomPixel or If Bottom Pixel > 0.5,then Result = 1 - 2 x (1 - TopPixel) x (1 - BottomPixel)
+**Formula:** If Bottom Pixel <= 0.5,then Result = 2 x TopPixel x BottomPixel or If Bottom Pixel > 0.5,then Result = 1 - 2 x (1 - TopPixel) x (1 - BottomPixel)
 
-Effect: This mode either multiplies or screens colors, depending on the base color, leading to an increase in contrast.
+**Effect:** This mode either multiplies or screens colors, depending on the base color, leading to an increase in contrast.
 
 D. Difference
 Mathematical Operation: The Difference mode subtracts the bottom layer from the top layer or vice versa, to always get a positive value.
 
-Formula: Result = [TopPixel - BottomPixel] 
+**Formula:** Result = [TopPixel - BottomPixel] 
 
-Effect: This mode is useful for creating abstract art by highlighting differences between layers.
+**Effect:** This mode is useful for creating abstract art by highlighting differences between layers.
 
-F. Hue, Saturation, Color, Luminosity
+**F. Hue, Saturation, Color, Luminosity**
 These modes are a bit more complex as they involve converting the color values into a different color space (like HSL—Hue, Saturation, Luminosity) and then combining components of the top and bottom layers differently:
 Hue: Takes the hue of the top layer and the saturation and luminosity of the bottom layer.
 
-Saturation: Takes the saturation of the top layer with the hue and luminosity from the bottom layer.
+**Saturation:** Takes the saturation of the top layer with the hue and luminosity from the bottom layer.
 
-Color: Combines the hue and saturation of the top layer with the luminosity of the bottom layer.
+**Color:** Combines the hue and saturation of the top layer with the luminosity of the bottom layer.
 
-Luminosity: Takes the luminosity of the top layer and combines it with the hue and saturation of the bottom layer.
+**Luminosity:** Takes the luminosity of the top layer and combines it with the hue and saturation of the bottom layer.
 
 
 ## 3. Making Visual Effects
