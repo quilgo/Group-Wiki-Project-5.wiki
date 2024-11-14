@@ -111,7 +111,36 @@ Vectors and matrices are the bread and butter of computer graphics. They help wi
 
 ![](https://vitaminac.github.io/Matrices-in-Computer-Graphics/Projecting.png)
 
+Vitaminac. (n.d.). Matrices in computer graphics. Retrieved [date you accessed the site], from https://vitaminac.github.io/Matrices-in-Computer-Graphics/
+
+A. Coordinate Axes:
++x and -x: This is the horizontal axis, which usually represents the width of whatever you're looking at.
++y and -y: This is the vertical axis, representing the height.
++z and -z: Although not visible in this view, this axis would normally come in and out of the screen, adding a sense of depth.
++w and -w: Sometimes, graphics use a fourth dimension, not just the usual three. This 'w' axis is used especially in 3D rendering to handle complex transformations like making things look closer or farther away.
+
+B. Colored Plane (w=1):
+There’s a pink plane in the picture marked with "w=1." This tells us that we're looking at a specific slice of the 4-dimensional space where the value of 'w' is fixed at 1. This is a trick used in projective geometry to manage transformations like scaling, rotating, and moving objects more smoothly.
+
+C. Points:
+Green Ball (1.0, 0.8, 1.0): This represents a spot in 3D space. The numbers show their position along the x, y, and w axes. There’s no z-value given, which might mean it's at the default zero level, depending on how this is set up.
+Purple Ball (2.5, 2.0, 2.5): This is another point, and it looks like it might be a transformed version of the green ball or just another relevant spot. It's positioned differently and helps illustrate changes or interactions on the pink plane.
+
 ![](https://vitaminac.github.io/Matrices-in-Computer-Graphics/scaling-2D.png)
+
+Vitaminac. (n.d.). Matrices in computer graphics. Retrieved [date you accessed the site], from https://vitaminac.github.io/Matrices-in-Computer-Graphics/
+
+A. Top Left: Unscaled
+Scaling Factors (kx = 1, ky = 1): In this first panel, the robot looks just like it normally does – no changes have been made to its size. The scaling factors for both width (x) and height (y) are 1, which means the robot keeps its original dimensions.
+
+B. Top Right: Uniform Scaling
+Scaling Factors (kx = 2, ky = 2): Here, the robot has been made bigger, exactly two times larger in both width and height. This kind of scaling keeps everything in proportion, just making the robot look like a bigger version of its usual self.
+
+C. Bottom Left: Non-uniform Scaling (Horizontal Stretch and Vertical Compression)
+Scaling Factors (kx = 1.75, ky = 0.75): In this panel, the robot is stretched out wider and squashed shorter. Its width is increased by a factor of 1.75, making it broader, while its height is reduced by a factor of 0.75, making it shorter than the original.
+
+D. Bottom Right: Non-uniform Scaling (Moderate Stretch and Increase)
+Scaling Factors (kx = 1.5, ky = 2.25): This time, the robot is stretched a bit wider and a lot taller. It’s 1.5 times wider and 2.25 times taller than originally. This changes the robot's shape more noticeably, making it look quite different from how it started.
 
 # Conclusion
 The cool blend of math and tech doesn’t just make movies look good; it keeps us glued to the screen. As technology evolves, the math behind it gets even more intriguing, shaping the future of filmmaking. Can’t wait to see where it takes us next!
