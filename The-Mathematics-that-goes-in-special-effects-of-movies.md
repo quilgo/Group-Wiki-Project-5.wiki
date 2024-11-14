@@ -60,9 +60,9 @@ Effect: This mode is useful for creating abstract art by highlighting difference
 F. Hue, Saturation, Color, Luminosity
 These modes are a bit more complex as they involve converting the color values into a different color space (like HSL—Hue, Saturation, Luminosity) and then combining components of the top and bottom layers differently:
 Hue: Takes the hue of the top layer and the saturation and luminosity of the bottom layer.
-Saturation: Takes the saturation of the top layer with the hue and luminosity from the bottom layer.
-Color: Combines the hue and saturation of the top layer with the luminosity of the bottom layer.
-Luminosity: Takes the luminosity of the top layer and combines it with the hue and saturation of the bottom layer.
+### Saturation: Takes the saturation of the top layer with the hue and luminosity from the bottom layer.
+### Color: Combines the hue and saturation of the top layer with the luminosity of the bottom layer.
+### Luminosity: Takes the luminosity of the top layer and combines it with the hue and saturation of the bottom layer.
 
 ## 3. Making Visual Effects
 Jeffrey A. Okun and Susan Zwerman’s "The VES Handbook of Visual Effects" dives into the complex planning and math that create visual effects. They talk about using projective geometry for tracking camera movements, ensuring that digital elements match up perfectly with live-action footage. Also, they mention using hefty physics equations to simulate natural phenomena like water and fire realistically (Okun & Zwerman, 2021).
