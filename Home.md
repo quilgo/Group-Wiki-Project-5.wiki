@@ -1,3 +1,3 @@
-Welcome to Group 5's WIKI project.
+Welcome to Group 5's Wiki Project!
 
-In this wiki project, we explore the transformative role of mathematics from 1990 to the present, revealing how it powers the heart-pounding visuals and complex, responsive environments in modern entertainment like movies and TV shows. We delve into how mathematical principles and algorithms animate virtual worlds and create the mind-bending special effects that make the fantastical elements of movies and games seem real.
+In this project, we dive into the fascinating journey of how mathematics has shaped modern entertainment from the 1990s to today. From jaw-dropping visuals to immersive, interactive worlds, math is the hidden hero behind the magic we see in movies, TV shows, and video games. We'll explore how mathematical principles and algorithms bring virtual worlds to life and create stunning special effects that make the impossible feel real. Join us as we uncover the incredible role math plays in turning imagination into reality!
