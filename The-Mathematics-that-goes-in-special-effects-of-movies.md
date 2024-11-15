@@ -1,6 +1,6 @@
 
 # Introduction
-When we watch movies, it’s not just about the story that pulls us in, but also those awesome visuals that seem downright magical. Ever wonder how they make those unreal scenes look so believable? Well, it turns out, a lot of it comes down to some pretty neat math that goes into special effects. Whether it’s jaw-dropping action scenes or intricate animations in indie films, math is a big part of the magic.
+When we watch movies, it’s not just about the story that pulls us in, but also those awesome visuals that seem downright magical. Ever wonder how they make those unreal scenes look so believable? It turns out, a lot of it comes down to some pretty neat math that goes into special effects. Whether it’s jaw-dropping action scenes or intricate animations in indie films, math is a big part of the magic. In this exploration, we’ll dive into how computer graphics work, the art of digital compositing, and the sophisticated use of projective geometry that makes it all possible.
 
 ## 1. Computer Graphics Basics
 So, computer graphics are super important in movies, and they’re all about math. According to Peter Shirley's book, "Fundamentals of Computer Graphics," this whole thing works through something called the graphics pipeline. This is like the factory line where 3D models get turned into the cool images we see on screen. They use things called matrices and vectors to move and tweak these models. Then there’s this awesome technique called ray tracing, which simulates how light bounces around and interacts with objects. It makes scenes super realistic using some smart geometry and algebra tricks (Shirley, et al., 2016).
@@ -143,7 +143,7 @@ D. Bottom Right: Non-uniform Scaling (Moderate Stretch and Increase)
 Scaling Factors (kx = 1.5, ky = 2.25): This time, the robot is stretched a bit wider and a lot taller. It’s 1.5 times wider and 2.25 times taller than originally. This changes the robot's shape more noticeably, making it look quite different from how it started.
 
 # Conclusion
-The cool blend of math and tech doesn’t just make movies look good; it keeps us glued to the screen. As technology evolves, the math behind it gets even more intriguing, shaping the future of filmmaking. Can’t wait to see where it takes us next!
+The seamless blend of mathematics and technology doesn't just enhance the visual appeal of movies; it revolutionizes how we experience storytelling. As technology advances, the underlying mathematics becomes even more crucial, promising even more spectacular developments in filmmaking. The future of this dynamic field is bound to offer new tools and techniques that will continue to amaze and captivate audiences worldwide. We're just at the beginning of discovering all the possibilities.
 
 ### References
 "Mathematics for Computer Graphics"
