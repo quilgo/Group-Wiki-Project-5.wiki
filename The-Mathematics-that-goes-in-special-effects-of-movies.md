@@ -6,6 +6,7 @@ When we watch movies, it’s not just about the story that pulls us in, but also
 So, computer graphics are super important in movies, and they’re all about math. According to Peter Shirley's book, "Fundamentals of Computer Graphics," this whole thing works through something called the graphics pipeline. This is like the factory line where 3D models get turned into the cool images we see on screen. They use things called matrices and vectors to move and tweak these models. Then there’s this awesome technique called ray tracing, which simulates how light bounces around and interacts with objects. It makes scenes super realistic using some smart geometry and algebra tricks (Shirley, et al., 2016).
 
 * Ray Tracing
+
 Ray tracing is a way to make images look incredibly lifelike with effects like reflections and shadows. It’s like tracing the journey of light rays in the digital world to figure out the right color for each pixel.
 
 
