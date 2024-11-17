@@ -32,6 +32,7 @@ Rays can also reflect or refract at points of contact, governed by the laws of r
 In Ron Brinkmann's "The Art and Science of Digital Compositing," we learn how filmmakers blend different visuals into a single shot. This process tweaks pixel values using algebra and calculus to pull off effects like creating shadows or making objects appear translucent. Brinkmann explains that mixing these layers smoothly involves math functions like adding and multiplying pixel values (Brinkmann, 2008).
 
 * Blending Modes
+
 Blending modes are like the recipes for deciding how to mix different layers based on math operations like multiply (for making shadows) and screen (for adding highlights).
 
 ![](https://www.dreamstale.com/wp-content/uploads/2014/03/blending-mode-examples-large.jpg)
@@ -108,6 +109,7 @@ How this applies to visual effects, these projective geometry principles help ar
 John Vince’s "Mathematics for Computer Graphics" is a treasure trove of the math you need for graphics work. He covers the basics like vectors, which are essential for moving objects around in 3D space, and matrices, which help transform these objects (Vince, 2017).
 
 * Vectors and Matrices
+
 Vectors and matrices are the bread and butter of computer graphics. They help with everything from placing objects in the scene to lighting them correctly.
 
 ![](https://vitaminac.github.io/Matrices-in-Computer-Graphics/Projecting.png)
