@@ -63,6 +63,8 @@ Since computers don't appreciate art like artists do, only computation will get 
 
 ![image](https://github.com/user-attachments/assets/5fb4425a-d9df-400a-89c0-86cbd5e8785b)
 
+_Extracted from https://www.geeksforgeeks.org/coordinate-geometry/_
+
 Coordinate geometry acts as a bridge to connect between art and computer technologies, using x to describe how wide a subject is to the right, with y tells how tall that subject. The coordinates will dictate how the subject's location at any given time, and how big or small the subject will display with a simple division or multiplication.
 
 ![image](https://github.com/user-attachments/assets/01bfbc38-13dc-412b-9985-356978993005)
@@ -82,14 +84,24 @@ r is the radius (distance from the center of rotation).
 
 θ(t) is the angle of rotation at time.
 
-The sine and cosine functions describe the position of the object along the x and y axes as it moves along the circumference of a circle. This type of motion is often used for animating rotating wheels, planets, and characters performing circular movements (like Woody rotating his body away to act still when Andy comes in)
+The sine and cosine functions describe the position of the object along the x and y axes as it moves along the circumference of a circle. This type of motion is often used for animating rotating wheels, planets, and characters performing circular movements (like Woody rotating his body away to act still when Andy comes in).
+
+Let's give an example: Assume Woody's arm has an initial angle of 0∘ and rotate at a constant velocity 30∘ per second. If the provided arm length is 1 meter, the wrist position after 1 second would be:
+
+                                                             x(1)=1⋅cos(30∘)≈0.866
+
+                                                             y(1)=1⋅sin(30∘)≈0.5
+
+After one second, the wrist location will end up at (0.866,0.5) relative to the shoulder. This approach is fundamental to animating objects that rotate around a fixed point, such as wheels, planets, or even the movement of a camera in 3D animation.
+
+
 
 ## - **Rendering and Lightning**
 
 
 
 
-## - **Physical Movement and Behaviors of Animated Bodies**
+## - **Conclusion**
 
 
 ## - **Sources**
