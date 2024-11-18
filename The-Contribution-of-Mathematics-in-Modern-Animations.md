@@ -57,7 +57,7 @@ After applying Catmull-Clark Subdivision, the character's surface is much smooth
 
 ## - **Animation and Motion**
 
-
+Let's say the animators finished the characters' design to their liking, it cannot be called an animation without the characters moving by themselves right? It is certainly very time-consuming to draw every frame by hand without help of computers, and often can be more expensive in development as well. Yes, the original Tom & Jerry created by animators William Hanna and Joseph Barbera were all hand drawn, which still a timeless masterpiece until this day. However, it is not commercially viable given today's standard of how fast studios releasing new movies.
 
 
 ## - **Rendering and Lightning**
