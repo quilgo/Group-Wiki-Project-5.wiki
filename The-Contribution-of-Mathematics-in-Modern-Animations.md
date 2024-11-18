@@ -59,7 +59,17 @@ After applying Catmull-Clark Subdivision, the character's surface is much smooth
 
 Let's say the animators finished the characters' design to their liking, it cannot be called an animation without the characters moving by themselves right? It is certainly very time-consuming to draw every frame by hand without help of computers, and often can be more expensive in development as well. Yes, the original Tom & Jerry created by animators William Hanna and Joseph Barbera were all hand drawn, which still a timeless masterpiece until this day. However, it is not commercially viable given today's standard of how fast studios releasing new movies.
 
+Since computers don't appreciate art like artists do, only computation will get them to work (literally), and they would like to receive a precise coordinate in order to tell how wide and high the object is, in which we called coordinate geometry.
 
+![image](https://github.com/user-attachments/assets/5fb4425a-d9df-400a-89c0-86cbd5e8785b)
+
+Coordinate geometry acts as a bridge to connect between art and computer technologies, using x to describe how wide a subject is to the right, with y tells how tall that subject. The coordinates will dictate how the subject's location at any given time, and how big or small the subject will display with a simple division or multiplication.
+
+![image](https://github.com/user-attachments/assets/01bfbc38-13dc-412b-9985-356978993005)
+
+_The provided coordinates can tell us and computers both where Woody is at any instant of time. Extracted from https://ed.ted.com/lessons/pixar-the-math-behind-the-movies-tony-derose by Tony Derose_
+
+But then here come the question: How can a subject move around and rotate its body? 
 ## - **Rendering and Lightning**
 
 
