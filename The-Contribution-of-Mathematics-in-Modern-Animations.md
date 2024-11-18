@@ -12,6 +12,7 @@ What if I get to tell you the math behind these animations, we already have acce
 
 ![image](https://github.com/user-attachments/assets/88c0d8b3-fa3a-4386-958c-58de20e0212a)
 
+_Geometry behind Lion King's characters, extracted from https://www.ideasanimation.net/top-5-ways-animators-use-math/_
 
 
 When it comes to 3D modeling, the progress behind is a bit more complicated. It involves between 2 techniques, Polygonal and Nurbs:
@@ -21,6 +22,8 @@ When it comes to 3D modeling, the progress behind is a bit more complicated. It 
 **Nurbs(Non-Uniform Rational B-Splines):**
 
 ![image](https://github.com/user-attachments/assets/545d1b7f-77c5-4054-9ada-2ac80fdbd6a8)
+
+_Extracted from_ https://scholarworks.moreheadstate.edu/cgi/viewcontent.cgi?article=1036&context=student_scholarship_posters
 
 
  Uses control points connected by splines to create curves. NURBS modeling is often used in movies, architecture, and product design.
@@ -43,7 +46,9 @@ Here is an example of difference before subdivision and after subdivision:
 ![image](https://github.com/user-attachments/assets/a89caefd-dc08-45d8-b109-7366c1a8650c)
 ![image](https://github.com/user-attachments/assets/563ff839-bb3b-4fd0-baf0-b6b818cb92f4)
 
-After applying Catmull-Clark Subdivision, the character's surface is much smoother, better in telling the characteristic and design of their facial.
+_Example using Autodesk Maya program, extracted from_ https://scholarworks.moreheadstate.edu/cgi/viewcontent.cgi?article=1036&context=student_scholarship_posters
+
+After applying Catmull-Clark Subdivision, the character's surface is much smoother, better in telling the characteristic and design of their facial. 
 
 
 
