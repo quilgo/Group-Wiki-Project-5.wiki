@@ -7,9 +7,19 @@ In this project, we dive into the fascinating journey of how mathematics has sha
 
 ![](https://cdn.wccftech.com/wp-content/uploads/2019/11/unity_rtxgi.gif)
 
+
+In this example, it shows a video game with and without raytracing
+
+
 Smith, N. (2024, November 15). Raytracing will be the new standard in two to three years, says Synced developer. Wccftech. Retrieved November 18, 2024, from https://wccftech.com/raytracing-will-be-the-new-standard-in-two-to-three-years-says-synced-developer/
 
 
+
+
 ![](https://viralcontent.net/content/images/FUlZPb0ZTqSbPJJcMlnOIT2qDWPaNgK2TB8vgcmT.png)
+
+
+In this example, it shows, the before and after CGI is used on an actor.
+
 
 National Film Institute. (n.d.). Special effects in movies. Retrieved November 18, 2024, from https://www.nfi.edu/special-effects-in-movies/
