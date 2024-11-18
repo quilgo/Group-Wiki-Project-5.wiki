@@ -4,12 +4,39 @@ Have you wondered how do the animators from studios such as DreamWorks and Disne
 
 
 
-- **Modeling and Geometry**
+- **Modeling**
+
 At first glance, most people watching movies like Frozen are focused in the visual, characters' storytelling, seems like a purely creative artistic endeavor. This is especially true to viewers without mathematics background as the process involving math behind the scenes is intimidating, which is understandable.
 
-What if I get to tell you the math behind these animations, we already have access to some of it in high school? Computers do not understand the art, but they understand equations and computation. 
+What if I get to tell you the math behind these animations, we already have access to some of it in high school? Yes, geometry. Geometry is involved in a character's defined shape, characteristics, their background size, their clothes, and so on. The idea is to create a balanced basic shape of a character, before adding more touch for their final design. This process also made the characters' models stay consistent on screen.
 
-![image](https://github.com/user-attachments/assets/74534baf-f9e4-4582-a42a-af8bd658de8d)
+![image](https://github.com/user-attachments/assets/88c0d8b3-fa3a-4386-958c-58de20e0212a)
+
+
+
+When it comes to 3D modeling, the progress behind is a bit more complicated. It involves between 2 techniques, Polygonal and Nurbs:
+
+**Polygonal:** Uses a mesh of thousands of flat triangles to create a shape, often used in video game creation.
+
+**Nurbs(Non-Uniform Rational B-Splines):**
+
+![image](https://github.com/user-attachments/assets/545d1b7f-77c5-4054-9ada-2ac80fdbd6a8)
+
+
+ Uses control points connected by splines to create curves. NURBS modeling is often used in movies, architecture, and product design.
+
+Both approaches have their own drawbacks, such as Polygonal, despite being easy to use, is difficult to create a perfectly smooth curve, not suitable for movie production, while Nurbs' drawback is its complexity in manipulation. Both approaches later on unified under Catmull-Clark Subdivision in 1978 by Edwin Catmull and Jim Clark, used in computer graphics to make smooth surfaces. 
+
+Here is an example of difference before subdivision and after subdivision:
+
+![image](https://github.com/user-attachments/assets/05da5867-b296-452a-bdba-9abe2c6eee64)
+![image](https://github.com/user-attachments/assets/a89caefd-dc08-45d8-b109-7366c1a8650c)
+![image](https://github.com/user-attachments/assets/563ff839-bb3b-4fd0-baf0-b6b818cb92f4)
+
+After applying Catmull-Clark Subdivision, the character's surface is much smoother, better in telling the characteristic and design of their facial.
+
+
+
 
 
 - **Animation and Motion**
