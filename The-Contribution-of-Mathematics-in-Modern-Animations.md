@@ -1,10 +1,10 @@
-**Introduction**
+#  **Introduction**
 
 Have you wondered how do the animators from studios such as DreamWorks and Disney managed to create many magnificent 3D movies using technologies? Mathematics plays a crucial role in the world of animation, and its contributions to our modern animation's visual storytelling have been nothing short of revolutionary. From the creation of lifelike character movements to the generation of stunning visual effects, mathematical principles like geometry, algebra, calculus, and linear algebra are woven into the very fabric of animation technology.
 
 
 
-- **Modeling**
+## - **Modeling**
 
 At first glance, most people watching movies like Frozen are focused in the visual, characters' storytelling, seems like a purely creative artistic endeavor. This is especially true to viewers without mathematics background as the process involving math behind the scenes is intimidating, which is understandable.
 
@@ -27,6 +27,7 @@ When it comes to 3D modeling, the progress behind is a bit more complicated. It 
 
 Both approaches have their own drawbacks, such as Polygonal, despite being easy to use, is difficult to create a perfectly smooth curve, not suitable for movie production, while Nurbs' drawback is its complexity in manipulation. Both approaches later on unified under Catmull-Clark Subdivision in 1978 by Edwin Catmull and Jim Clark, used in computer graphics to make smooth surfaces. 
 
+The technique of Catmull-Clark Subdivision starts with a mesh of input polygons. For each polygon - or face - P with vertices V in the mesh For each vertex v of the polygon P Calculate the Face Point - the average of all vertices of the polygon face
 Here is an example of difference before subdivision and after subdivision:
 
 ![image](https://github.com/user-attachments/assets/05da5867-b296-452a-bdba-9abe2c6eee64)
@@ -39,17 +40,18 @@ After applying Catmull-Clark Subdivision, the character's surface is much smooth
 
 
 
-- **Animation and Motion**
+
+## - **Animation and Motion**
 
 
 
 
-- **Rendering and Lightning**
+## - **Rendering and Lightning**
 
 
 
 
-- **Physical Movement and Behaviors of Animated Bodies**
+## - **Physical Movement and Behaviors of Animated Bodies**
 
 
-- **Sources**
+## - **Sources**
