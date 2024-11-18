@@ -121,7 +121,10 @@ Going deeper in the concept of _**rigging**_ as previously mentioned, the more c
 
 _The comparison between a doll with active ragdoll physics and one with normal physics, extracted from_ https://forums.unrealengine.com/t/batman-arkham-series-active-ragdoll-animation-system/37897
 
-Ragdoll physics enhances the realism of character animations by allowing bodies to react naturally to forces such as gravity, collisions, and impacts. The difference is very significant, as an active ragdoll was more reactive compare to the normal one. This is a significant improvement over traditional methods, where animators would need to manually animate such movements (Tom and Jerry, Looney Tunes, movies that were completely hand drawn ). Instead of manually animating each frame of a character’s fall, collapse, or reaction to an impact, ragdoll physics allows the system to automatically simulate these behaviors based on the environment and physical interactions, saving animators considerable amount of time to animate every single frame of impact.
+Ragdoll physics enhances the realism of character animations by allowing bodies to react naturally to forces such as gravity, collisions, and impacts. The difference is very significant, as an active ragdoll was more reactive compare to the normal one. This is a significant improvement over traditional methods, where animators would need to manually animate such movements (Tom and Jerry, Looney Tunes, movies that were completely hand drawn ). Instead of manually animating each frame of a character’s fall, collapse, or reaction to an impact, ragdoll physics allows the system to automatically simulate these behaviors based on the environment and physical interactions, saving animators considerable amount of time to animate every single frame of impact(Mulley, G., & Bittarelli, M. (2007)).
+
+_Woody flopping while getting dragged by Scud was a result of ragdoll physics in place. Isn't it interesting?_
+
 
 
 ## 3. **Rendering and Lightning**
@@ -129,10 +132,10 @@ Ragdoll physics enhances the realism of character animations by allowing bodies 
 
 
 
-## 4. **Conclusion**
+# **Conclusion**
 
 
-## 5. **Sources**
+## **Sources**
 
 
 https://scholarworks.moreheadstate.edu/cgi/viewcontent.cgi?article=1036&context=student_scholarship_posters
