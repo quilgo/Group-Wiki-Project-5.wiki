@@ -148,23 +148,20 @@ Scaling Factors (kx = 1.5, ky = 2.25): This time, the robot is stretched a bit w
 # Conclusion
 The seamless blend of mathematics and technology doesn't just enhance the visual appeal of movies; it revolutionizes how we experience storytelling. As technology advances, the underlying mathematics becomes even more crucial, promising even more spectacular developments in filmmaking. The future of this dynamic field is bound to offer new tools and techniques that will continue to amaze and captivate audiences worldwide. We're just at the beginning of discovering all the possibilities.
 
-### References
-"Mathematics for Computer Graphics"
-* Author: John Vince
-* Edition: Often has multiple editions; latest might be 5th
-* Year: Latest editions around 2017 (for the 5th edition)
+### References  
+- Brinkmann, R. (2008). *The Art and Science of Digital Compositing* (2nd ed.).  
 
-"The Art and Science of Digital Compositing"
-* Author: Ron Brinkmann
-* Edition: 2nd edition
-* Year: 2008
+- Okun, J. A., & Zwerman, S. (2021). *The VES Handbook of Visual Effects*.  
 
-"Fundamentals of Computer Graphics"
-* Authors: Peter Shirley, et al. (including Steve Marschner as one of the authors in later editions)
-* Edition: The book has multiple editions; the 4th edition was published around 2016
+- Shirley, P., et al. (2016). *Fundamentals of Computer Graphics* (4th ed.).  
 
-"The VES Handbook of Visual Effects: Industry Standard VFX Practices and Procedures"
-* Authors: Jeffrey A. Okun and Susan Zwerman
-* Edition: Various editions; ensure the latest edition is used, possibly the 3rd
-* Year: Latest editions around 2020 or 2021
-***
+- Vince, J. (2017). *Mathematics for Computer Graphics*.  
+
+- NVIDIA. (n.d.). Discover ray tracing. Retrieved October 10, 2023, from 
+[https://developer.nvidia.com/discover/ray-tracing](https://developer.nvidia.com/discover/ray-tracing)  
+
+- Dreamstale. (n.d.). Layer blending modes in Photoshop. Retrieved October 10, 2023, from [https://www.dreamstale.com/layer-blending-modes-in-photoshop/](https://www.dreamstale.com/layer-blending-modes-in-photoshop/)  
+
+- Vitaminac. (n.d.). Matrices in computer graphics. Retrieved October 10, 2023, from [https://vitaminac.github.io/Matrices-in-Computer-Graphics/](https://vitaminac.github.io/Matrices-in-Computer-Graphics/)  
+
+- Encyclopedia Britannica, Inc. (2002). Projective geometry. Retrieved from [https://www.britannica.com/science/projective-geometry](https://www.britannica.com/science/projective-geometry).  
