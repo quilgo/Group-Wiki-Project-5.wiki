@@ -4,7 +4,7 @@ Have you wondered how do the animators from studios such as DreamWorks and Disne
 
 
 
-## - **Modeling**
+## 1. **Modeling**
 
 At first glance, most people watching movies like Frozen are focused in the visual, characters' storytelling, seems like a purely creative artistic endeavor. This is especially true to viewers without mathematics background as the process involving math behind the scenes is intimidating, which is understandable.
 
@@ -55,7 +55,7 @@ After applying Catmull-Clark Subdivision, the character's surface is much smooth
 
 
 
-## - **Animation and Motion**
+## 2. **Animation and Motion**
 
 Let's say the animators finished the characters' design to their liking, it cannot be called an animation without the characters moving by themselves right? It is certainly very time-consuming to draw every frame by hand without help of computers, and often can be more expensive in development as well. Yes, the original Tom & Jerry created by animators William Hanna and Joseph Barbera were all hand drawn, which still a timeless masterpiece until this day. However, it is not commercially viable given today's standard of how fast studios releasing new movies.
 
@@ -107,21 +107,39 @@ Back to the topic, in order to rotate a limb in 2D space, the rotation matrix is
 
                                                                y′=x⋅sin(θ)+y⋅cos(θ)
 
-where θ is the angle of rotation, and (x,y) are the coordinates of the wrist.
+where θ is the angle of rotation, and (x,y) are the coordinates of the wrist. 
 
-## - **Rendering and Lightning**
+Going deeper in the concept of _**rigging**_ as previously mentioned, the more common term to describe the behavior of character's skeleton is _**ragdoll physics**_. Jurassic Park: Trespasser (1998) was the first video game to use ragdoll physics. The game was developed by DreamWorks Interactive and was based on The Lost World: Jurassic Park. 
+
+![image](https://github.com/user-attachments/assets/deee8e0c-333b-4532-ae69-2150140c3275)
+
+![image](https://github.com/user-attachments/assets/330d2584-d091-4b63-9f62-3ceec074d458)
+
+![image](https://github.com/user-attachments/assets/b64e04a8-2bc6-403e-9b4f-52b8dbe97888)
+
+![image](https://github.com/user-attachments/assets/4f3047c5-3b0b-43e4-b8ca-dfc81b7e38e9)
+
+_The comparison between a doll with active ragdoll physics and one with normal physics, extracted from_ https://forums.unrealengine.com/t/batman-arkham-series-active-ragdoll-animation-system/37897
+
+Ragdoll physics enhances the realism of character animations by allowing bodies to react naturally to forces such as gravity, collisions, and impacts. The difference is very significant, as an active ragdoll was more reactive compare to the normal one. This is a significant improvement over traditional methods, where animators would need to manually animate such movements (Tom and Jerry, Looney Tunes, movies that were completely hand drawn ). Instead of manually animating each frame of a character’s fall, collapse, or reaction to an impact, ragdoll physics allows the system to automatically simulate these behaviors based on the environment and physical interactions, saving animators considerable amount of time to animate every single frame of impact.
+
+
+## 3. **Rendering and Lightning**
 
 
 
 
-## - **Conclusion**
+## 4. **Conclusion**
 
 
-## - **Sources**
+## 5. **Sources**
 
 
 https://scholarworks.moreheadstate.edu/cgi/viewcontent.cgi?article=1036&context=student_scholarship_posters
 
-https://www.geeksforgeeks.org/coordinate-geometry/
+GeeksforGeeks. (2024a, April 25). Coordinate geometry - concept, formulas, coordinate plane, examples. https://www.geeksforgeeks.org/coordinate-geometry/ 
 
 Hanrahan, P., and Krueger, W. 1993. “Reflection from layered surfaces due to subsurface scattering,” in Proceedings of the 20th Annual Conference on Computer Graphics and Interactive Techniques (New York, NY). p. 165–74.
+
+Mulley, G., & Bittarelli, M. (2007, April 25). Ragdoll Physics. p. 2-4
+https://www.cs.rpi.edu/~cutler/classes/advancedgraphics/S07/final_projects/mulley_bittarelli.pdf 
