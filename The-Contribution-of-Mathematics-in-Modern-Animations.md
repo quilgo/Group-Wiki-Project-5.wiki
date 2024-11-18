@@ -69,7 +69,21 @@ Coordinate geometry acts as a bridge to connect between art and computer technol
 
 _The provided coordinates can tell us and computers both where Woody is at any instant of time. Extracted from https://ed.ted.com/lessons/pixar-the-math-behind-the-movies-tony-derose by Tony Derose_
 
-But then here come the question: How can a subject move around and rotate its body? 
+But then here come the question: How can a subject move around and rotate its body? That's when _**Trigonometry**_ comes onto the stage. When animating objects or characters, rotations are often modeled using angles, and trigonometric functions describe how objects move along circular arcs. For example, a rotating object can be described by:
+
+                                                                   𝑥(𝑡)=𝑟⋅cos(𝜃(𝑡))
+
+                                                                   y(t)=r⋅sin(θ(t))
+                          
+Where:
+
+
+r is the radius (distance from the center of rotation).
+
+θ(t) is the angle of rotation at time.
+
+The sine and cosine functions describe the position of the object along the x and y axes as it moves along the circumference of a circle. This type of motion is often used for animating rotating wheels, planets, and characters performing circular movements (like Woody rotating his body away to act still when Andy comes in)
+
 ## - **Rendering and Lightning**
 
 
