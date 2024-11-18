@@ -27,7 +27,16 @@ When it comes to 3D modeling, the progress behind is a bit more complicated. It 
 
 Both approaches have their own drawbacks, such as Polygonal, despite being easy to use, is difficult to create a perfectly smooth curve, not suitable for movie production, while Nurbs' drawback is its complexity in manipulation. Both approaches later on unified under Catmull-Clark Subdivision in 1978 by Edwin Catmull and Jim Clark, used in computer graphics to make smooth surfaces. 
 
-The technique of Catmull-Clark Subdivision starts with a mesh of input polygons. For each polygon - or face - P with vertices V in the mesh For each vertex v of the polygon P Calculate the Face Point - the average of all vertices of the polygon face
+The technique of Catmull-Clark Subdivision starts with a mesh of input polygons. For each polygon - or face - P with vertices V in the mesh For each vertex v of the polygon P, we calculate the Face Point - the average of all vertices of the polygon face, and edge point, which is the average of both the end point vertices and the face points of the faces sharing said edge, which abides by the formula:
+
+![image](https://github.com/user-attachments/assets/3ec9e77b-77e4-4bfc-b417-0f6c3a4c8947)
+ 
+**v**: vertex
+
+**R:** edge points
+
+**n:** numbers of face points
+
 Here is an example of difference before subdivision and after subdivision:
 
 ![image](https://github.com/user-attachments/assets/05da5867-b296-452a-bdba-9abe2c6eee64)
