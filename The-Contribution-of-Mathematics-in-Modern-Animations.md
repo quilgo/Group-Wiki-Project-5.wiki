@@ -92,9 +92,22 @@ Let's give an example: Assume Woody's arm has an initial angle of 0∘ and rotat
 
                                                              y(1)=1⋅sin(30∘)≈0.5
 
-After one second, the wrist location will end up at (0.866,0.5) relative to the shoulder. This approach is fundamental to animating objects that rotate around a fixed point, such as wheels, planets, or even the movement of a camera in 3D animation.
+After one second, the wrist location will end up at (0.866,0.5) relative to the shoulder. This approach is fundamental to animating objects that rotate around a fixed point, such as wheels, planets, or even the movement of a camera in 3D animation. This process is also an introduction to the math behind character's _**rigging**_, describes how the animators setting up a skeleton for the character, and trigonometry is used extensively to rotate and move the bones of the character’s skeleton, 
+
+Let's give another example: In Toy Story 1995, some of us might remember the scene where Woody and Buzz escaping the chasing Scud by grabbing onto the truck. When Woody rotated his joint to shrug off Scud, the angle between the leg, knee, and ankle joints is calculated using trigonometric functions. This allows the animator to control and simulate realistic joint rotations, gave the viewers a more thriving experience watching Woody frantically trying to shake off Scud. 
+
+![image](https://github.com/user-attachments/assets/b9b7903d-8bf8-4087-b04e-745c6e0c1179)
+
+_A frame captured in Scud chasing Woody and Buzz, Toy Story 1995_
+
+Back to the topic, in order to rotate a limb in 2D space, the rotation matrix is often used, which involves trigonometric functions. If a character's arm is attached to the shoulder and the wrist is being moved to a target location, the rotation of the arm relative to the shoulder can be calculated using:
+                                                                 
+                                                               x′=x⋅cos(θ)−y⋅sin(θ)
 
 
+                                                               y′=x⋅sin(θ)+y⋅cos(θ)
+
+where θ is the angle of rotation, and (x,y) are the coordinates of the wrist.
 
 ## - **Rendering and Lightning**
 
@@ -105,3 +118,10 @@ After one second, the wrist location will end up at (0.866,0.5) relative to the 
 
 
 ## - **Sources**
+
+
+https://scholarworks.moreheadstate.edu/cgi/viewcontent.cgi?article=1036&context=student_scholarship_posters
+
+https://www.geeksforgeeks.org/coordinate-geometry/
+
+Hanrahan, P., and Krueger, W. 1993. “Reflection from layered surfaces due to subsurface scattering,” in Proceedings of the 20th Annual Conference on Computer Graphics and Interactive Techniques (New York, NY). p. 165–74.
