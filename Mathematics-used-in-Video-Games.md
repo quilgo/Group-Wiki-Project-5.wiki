@@ -8,8 +8,6 @@ This is a 2D game made in 1985. If we put a XY-plane over how Mario moves (like 
 ![image](https://github.com/user-attachments/assets/450f68b4-f77e-40f9-81b1-325c7b6c980f)
 
 ## Math in 3D Video Games
-
-![image](https://github.com/user-attachments/assets/a5d2910f-731a-4398-af3f-cf04acce7f53)
-
+![](https://pikuma.com/images/blog/math-for-game-developers/camera-transformation.gif)
 ## Math in Virtual Reality
 ## Conclusion
