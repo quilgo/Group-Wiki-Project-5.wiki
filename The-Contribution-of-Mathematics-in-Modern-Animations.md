@@ -147,7 +147,7 @@ _The road to point Reyes (1983) by Lucasfilm (which later became Pixar), is an e
 
 How does rendering works in 3D actually? It involves breaking down complex shapes in a scene using polygons and squares, simulating how light interacts with 3D objects in a scene. This process is computationally intensive and may take from seconds to hours per frame, depending on the complexity of the scene and the quality settings used, also called _**ray tracing**_.
 
-Ray tracing works by simulating the path of light as it strikes objects and bounces off or passes through them. The method simulates light that behaves very similarly to how light behaves in the real world, resulting in more natural, realistic images.
+Ray tracing works by simulating the path of light as it strikes objects and bounces off or passes through them. The method simulates light that behaves very similarly to how light behaves in the real world, resulting in more natural, realistic images. The great
 
 ![image](https://github.com/user-attachments/assets/98f033be-7df4-4549-b814-b60d8123395b)
 
