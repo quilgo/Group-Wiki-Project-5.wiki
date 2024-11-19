@@ -184,8 +184,11 @@ The comparison between ray tracing on and off, it can be a tremendous difference
 
 # **Conclusion**
 
+Math plays a critical and foundational role in modern animation, enabling the creation of realistic, visually stunning, and computationally efficient animated content. The contribution of mathematics significantly reduce the cost and time requirement for animators for them to create all these wonderful animation, while providing a sense of realism, from modeling and rigging to rendering and physical simulations. The use of geometry, linear algebra, calculus, and statistics not only created the visual effects but also optimizing the performance of characters' animation, enhancing both viewers' immersion and animators alike.
 
 ## **References**
+
+Benton, A. (n.d.). Ray Tracing - all the maths. Advanced Graphics. https://www.cl.cam.ac.uk/teaching/1718/AdvGraph/1. Ray Tracing - All the Maths.pdf 
 
 Pharr, M., Jakob, W., and Humphreys, G. 2016. Physically Based Rendering: From Theory to Implementation. Cambridge, MA: Morgan Kaufmann.
 
