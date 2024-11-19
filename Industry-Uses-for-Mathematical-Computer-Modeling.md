@@ -60,7 +60,7 @@ decreasing the mass allows an increase in the angular frequency making the sprin
 
 A slower spring would have its angular frequency decrease. 
 
-## 2. Car Suspension (Under Construction)
+## 2. Car Suspension
 
 The spring simulation provides a good teaching tool for an introductory physics or engineering course.
 The applications for this modeling can extend to the suspension of a car. 
