@@ -1,20 +1,35 @@
 # Introduction
 As technology and math has developed over the past century, a new way for math to flourish has opened. Video games has been one of the more prominent successes from the improvement of math and technology. From simple 2D games to very complex 3D game, video games have only improved in what they are capable of doing. One thing to keep in mind is that math in video games is only as complex as the technology available. That is why older video games are a lot more simple compared to newer video games. 2D games involved simpler 2D equations in the XY-plane while 3D games involves more complex equations in the XYZ-plane.
-# Math in 2D Video Games
-When you think of math in the 2D plane, the first thing you probably think about is the XY-plane. This is exactly how it is thought about and implemented. When creating a 2D video game, developers will use equations like y=mx+b.
-## The Basics
+# The Basics
 ### Color
 The most overlooked but important bit of math involves how to get color in the game. Game designers use the RGB color model. This combines different amounts of red, green, and blue color to create the desired color. To do this they use the equation Final Color=(red, green, blue). The values of each color range from 0 to 255. This is the back bone to creating color in video games and is the reason we are able to see such different colors in them as well.
 ### Position
-The most important part of creating a video games is having your characters be where you want them to be. Whether that is an enemy on the ground walking side to side, or and enemy in the air flying up and down, it is important to make sure that they are moving how you want them to. "Animators use formulas to speed up and slow down creatures when they animate. These are called easing functions. One of the most commonly used easing functions uses squaring, where you multiply a number by itself. In animations, that number will be based on the time that has passed since the animation started: 
-![](https://images.squarespace-cdn.com/content/v1/611c524e2a8d943d6e30ed37/5748d93a-7cc7-4527-8879-292dba69cf6d/equation.png?format=2500w)
+The most important part of creating a video games is having your characters be where you want them to be. Whether that is an enemy on the ground walking side to side, or and enemy in the air flying up and down, it is important to make sure that they are moving how you want them to. "Animators use formulas to speed up and slow down creatures when they animate. These are called easing functions. One of the most commonly used easing functions uses squaring, where you multiply a number by itself. In animations, that number will be based on the time that has passed since the animation started:" (Denman, 2024)
 
-`y=x^2`
+<img width="631" alt="Screenshot 2024-11-19 020328" src="https://github.com/user-attachments/assets/97c5676d-3ed5-4bd6-b5cb-03f16b22b790">
 
-### Super Mario Bros
-This is a 2D game made in 1985. If we put a XY-plane over how Mario moves (like shown in the image below), we can see that his movements are just equations. When he runs left and right, he is moving along the X-Axis. When he jumps, he is moving along the Y-Axis. When he jumps while moving, he jumps in a parabola with the equation y=-x^2. 
+By adjusting each parameter in the equation, designers can "tailor the motion of objects to suit the needs of the game design and art direction" (Denman, 2024). This can also be used in conjunction with color to create a color changing effect over time. This simple equation creates the backbone for how objects move in a game.
+
+### Difficulty
+Difficulty creates challenge for the player. Developers don't want to make a game to easy because then people would find it boring, but they dont want to make it too hard because then people aren't going to want to play it. This situation becomes easy to solve using math. With games that use a leveling system, as the player progresses and gets stronger, so too should the enemies they encounter along the way. A simple way around this is from this equation:
+
+<img width="629" alt="Screenshot 2024-11-19 021850" src="https://github.com/user-attachments/assets/0a5d7de8-9bfd-434b-ae09-69b0af48d8fd">
+
+This equations helps developers figure out how to scale enemies and items to where the player is. While difficulty can be achieved in a number of ways, this equation has created a starting point for designers to create a rewarding experience for the player. 
+
+# Math in 2D Video Games
+When you think of math in the 2D plane, the first thing you probably think about is the XY-plane. This is exactly how it is thought about and implemented. When creating a 2D video game, developers will use equations like y=mx+b to create paths and movement for the characters in the game.
+
+### Simple Line Equations
+Simple line equations are equations that are in the form y=mx+b or some variant of that equation in the XY-plane. An easy way to see how these are used is if we look at a game called Super Mario Bros. This is one of the most popular video games ever made. Because it is a 2D game, we can look at it on the 2D plane. If we put a XY-plane over how Mario moves (like shown in the image below), we can see that his movements are just equations. When he runs left and right, he is moving along the X-Axis. When he jumps, he is moving along the Y-Axis. When he jumps while moving, he jumps in a parabola with the equation y=-x^2.
 
 ![image](https://github.com/user-attachments/assets/450f68b4-f77e-40f9-81b1-325c7b6c980f)
+
+### Trigonometry
+Trigonometry is vitally important when it comes to 2D games because it helps determine distance. Is the character close enough to the enemy to get hit? Is the character close enough to the "finish line" to complete the level? These are important questions that simple trigonometry can help solve. 
+
+![](https://cdn-jbaml.nitrocdn.com/TslETkoQPZQfqKchqmbgIbVlJeZplxgv/assets/images/optimized/rev-bffe884/gamedesignskills.com/wp-content/uploads/2024/01/image3.png) 
+
 
 ## Math in 3D Video Games
 Like with 2D videogames, we think of 3D video games as being in 3 Dimensions. This means the XYZ-plane.
