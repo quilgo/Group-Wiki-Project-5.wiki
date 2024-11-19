@@ -36,8 +36,9 @@ Renaming k over m as omega squared and only focusing on the simple general solut
 ![Oscillatory solution](http://spiff.rit.edu/classes/phys211/workshops/w13b/eqn_c.gif)
 (Richmond). 
 
-Phi is included as a phase shift or the motion beginning at a shifted position and omega is called the angular frequency, 
-the reciprocal of the time it takes to complete an oscillation multiplied by 2Pi. 
+$\phi$ is included as a phase shift or the motion beginning at a shifted position and $\omega$ is called the angular frequency, 
+the reciprocal of the time it takes to complete an oscillation multiplied by $2\pi$. 
+$\overrightarrow{A}$ vector is some amplitude in some direction. Making the oscillation either bigger or smaller. (Halliday et al. 2013)
 
 ### 1.2 Spring Simulation
 
