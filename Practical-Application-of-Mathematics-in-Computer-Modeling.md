@@ -39,7 +39,8 @@ Renaming k over m as omega squared and only focusing on the simple general solut
 Phi is included as a phase shift or the motion beginning at a shifted position and omega is called the angular frequency, 
 the reciprocal of the time it takes to complete an oscillation multiplied by 2Pi. 
 
-Now imagine a spring hanging from the ceiling with an object attached. What would its motion look like? 
+Now imagine a spring hanging from the ceiling with an object attached. 
+What would its motion look like? 
 From the position we can tell it is oscillating, so a programmer only needs to define variables in some software and let it run like so,
 
 ![Spring Motion](https://upload.wikimedia.org/wikipedia/commons/2/25/Animated-mass-spring.gif)
@@ -60,21 +61,28 @@ The spring simulation provides a good teaching tool for an introductory physics 
 The applications for this are modeling more complex systems such as suspension of a car.
 
 ![Car suspension](https://www.bremarauto.com/images/portfolio/4bar-3.gif)
-_Ride and Roll Animations: Bremar Automotion modeling the ride and roll characteristics of a 4 Bar Rear Suspension system_ (Training 2024).
+_Ride and Roll Animations: Bremar Automotion modeling the ride and roll 
+characteristics of a 4 Bar Rear Suspension system_ (Training 2024).
 
-Bremar Automotion used Altair MotionSolve, a Multi Body Dynamics (MBD) simulation package to analyze the triangulated 4 bar rear suspension systems to provide some guidelines around the strength of the arms and the loads that go into the chassis for Cartech. 
+Bremar Automotion used Altair MotionSolve, a Multi Body Dynamics (MBD) simulation package to 
+analyze the triangulated 4 bar rear suspension systems to provide some guidelines 
+around the strength of the arms and the loads that go into the chassis for Cartech. 
 
-A link to the article by Bemar Automation: [4 Bar Rear Suspension](https://www.bremarauto.com/case-studies/4-bar-rear-suspension)
+A link to the article by Bemar Automation: 
+[4 Bar Rear Suspension](https://www.bremarauto.com/case-studies/4-bar-rear-suspension)
 
 
 ## References
 
-Halliday, D., Resnick, R., & Walker, J. (2013). Fundamentals of physics extended. New York, New York: Wiley. 
+Halliday, D., Resnick, R., & Walker, J. (2013). 
+Fundamentals of physics extended. New York, New York: Wiley. 
 
-Harris, W., & Hall-Geisler, K. (2005). How car suspensions work. Retrieved from https://auto.howstuffworks.com/car-suspension.htm 
+Harris, W., & Hall-Geisler, K. (2005). How car suspensions work. 
+Retrieved November 18,2024, from https://auto.howstuffworks.com/car-suspension.htm 
 
-Richmond, M. (n.d.). Theory of damped harmonic motion. Retrieved from http://spiff.rit.edu/classes/phys211/workshops/w13b/damped_theory.html 
+Richmond, M. (n.d.). Theory of damped harmonic motion. Retrieved November 18,2024, from http://spiff.rit.edu/classes/phys211/workshops/w13b/damped_theory.html 
 
 Svjo. (2023). Retrieved from https://commons.wikimedia.org/wiki/File:Animated-mass-spring.gif 
 
-Training, R. (2024). 4 bar rear suspension - bremar automotion - melbourne. Retrieved from https://www.bremarauto.com/case-studies/4-bar-rear-suspension 
+Training, R. (2024). 4 Bar Rear Suspension. Retrieved November 18,2024, 
+from https://www.bremarauto.com/case-studies/4-bar-rear-suspension 
