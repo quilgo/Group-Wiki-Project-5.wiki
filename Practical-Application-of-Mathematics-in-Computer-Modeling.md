@@ -55,7 +55,7 @@ decreasing the mass allows an increase in the angular frequency making the sprin
 
 A slower spring would have its angular frequency decrease. 
 
-### Spring Applications
+## Spring Applications: Car Suspension
 The spring simulation provides a good teaching tool for an introductory physics or engineering course.
 The applications for this are modeling more complex systems such as suspension of a car.
 
@@ -66,45 +66,15 @@ Bremar Automotion used Altair MotionSolve, a Multi Body Dynamics (MBD) simulatio
 
 A link to the article by Bemar Automation: [4 Bar Rear Suspension](https://www.bremarauto.com/case-studies/4-bar-rear-suspension)
 
-This is just another physical system for example, but what about modeling a system that has a sociological component?  How would programmers go about modeling a system like traffic when humans behavior is a component to the behavior of traffic?
-
-## Traffic Flow Models
-To create an effective model of traffic flow, a few assumptions must be made.
-
-Planners and engineers use data to create mathematical models that describe how traffic moves 
-and predict where congestion might occur. 
-By analyzing traffic flow, experts can predict and address traffic issues, optimize designs, 
-and improve safety and efficiency on highways and streets.
-Traffic flow models are vital for managing traffic flow and reducing bottlenecks. 
-
-### Traffic Flow theory 
-Traffic Flow Theory is the study of the movement of vehicles and pedestrians on roadways. 
-The study that examines how traffic behaves and moves on roadways. 
-It looks at the interactions between vehicles, drivers, and road infrastructure. 
-The theory seeks to understand how traffic density, speed, 
-and flow interact to form patterns of congestion, free flow, or gridlock.
-Traffic flow is typically measured in terms of the number of vehicles passing a point on the road per unit of time. 
-
-**Core Concepts:**
-* **Flow** 
-The rate at which vehicles pass a point on a road.
-* **Density**
-The number of vehicles occupying some length of the road.
-* **Speed**
-The average speed of vehicles on the road.
-
-### Applications
-
-**Traffic Management and Control Systems**
-
-**Highway Capacity Design**
-
-**Public Transit Planning**
-
-
-
-
 
 ## References
 
--[Macroscopic traffic models ppt](https://web.mit.edu/1.041/www/lectures/L5-traffic-flow-theory-2024sp.pdf)
+Halliday, D., Resnick, R., & Walker, J. (2013). Fundamentals of physics extended. New York, New York: Wiley. 
+
+Harris, W., & Hall-Geisler, K. (2005). How car suspensions work. Retrieved from https://auto.howstuffworks.com/car-suspension.htm 
+
+Richmond, M. (n.d.). Theory of damped harmonic motion. Retrieved from http://spiff.rit.edu/classes/phys211/workshops/w13b/damped_theory.html 
+
+Svjo. (2023). Retrieved from https://commons.wikimedia.org/wiki/File:Animated-mass-spring.gif 
+
+Training, R. (2024). 4 bar rear suspension - bremar automotion - melbourne. Retrieved from https://www.bremarauto.com/case-studies/4-bar-rear-suspension 
