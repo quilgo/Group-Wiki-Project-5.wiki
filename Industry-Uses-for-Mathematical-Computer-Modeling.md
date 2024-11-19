@@ -1,8 +1,8 @@
 # Introduction
 
-Computer modeling allows engineers and scientists to better understand a system by providing a visual representation of a system.
+Computer modeling allows engineers and scientists to better understand a system by providing a visual representation of that system.
 The key advantages to computer models, as opposed to any other model type, 
-is the representation of a system as time progresses and the ability to simulate a system under 
+are the representation of a system as time progresses and the ability to simulate a system under 
 different conditions that are cost effective and immediately controllable. 
 Models are able to depict simple systems, such as an oscillating spring, 
 or more complex systems, such as the suspension of a car. 
@@ -145,7 +145,18 @@ and observing the suspension reaction as time progress.
 Computer modeling allowed Bremar to analysis the suspension system in a way 
 that was cost effective and controllable without needing to build a full-scale model.
 
-## References
+# Conclusion
+
+Computer models are able to depict simple systems, such as springs, 
+to more complex systems, such as the suspension of a car. 
+The advantages to these simulation
+are a cost effective and immediately controllable representation 
+of a system as time progresses and the ability to simulate a system under 
+varying conditions. 
+Computer modeling allows engineers, scientists, and anybody with an interest of some system, 
+to better understand a system by providing a visual representation of that system.
+
+# References
 Car crash gif. (2018).
  Retrieved November 18,2024, from https://giphy.com/gifs/crash-accident-car-xTiTnLJ2x3f2Q6LhCw 
 
