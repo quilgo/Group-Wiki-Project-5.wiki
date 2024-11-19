@@ -11,7 +11,7 @@ The obvious example for computer modeling is to pull from physics.
 After all, physics is the study of natural phenomenon and describes the motion of objects. 
 For simplicity, take a look at Hooke's Law of Springs and follow the creation of a simulation of a spring moving back and forth.
 
-### 1.1. Hooke's Law
+### 1.1 Hooke's Law
 Hooke's Law is the force of a spring is proportional to 
 the opposite of displacement of the spring, compressed or extended, 
 and the stiffness of the spring. Written as 
@@ -39,7 +39,7 @@ Renaming k over m as omega squared and only focusing on the simple general solut
 Phi is included as a phase shift or the motion beginning at a shifted position and omega is called the angular frequency, 
 the reciprocal of the time it takes to complete an oscillation multiplied by 2Pi. 
 
-### 1.2) Spring Simulation
+### 1.2 Spring Simulation
 
 Now imagine a spring hanging from the ceiling with an object attached. 
 What would its motion look like? 
@@ -58,7 +58,7 @@ decreasing the mass allows an increase in the angular frequency making the sprin
 
 A slower spring would have its angular frequency decrease. 
 
-## 2. Spring Application: Car Suspension
+## 2. Spring Application: Car Suspension (Under Construction)
 
 The spring simulation provides a good teaching tool for an introductory physics or engineering course.
 The applications for this modeling can extend to the suspension of a car. Such an animation gives a safe and insightful depiction to engineers, allowing them to understand how the suspension operates in real time, reacts to stress, and the like.
