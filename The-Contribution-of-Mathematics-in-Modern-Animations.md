@@ -6,6 +6,8 @@ Have you wondered how do the animators from studios such as DreamWorks and Disne
 
 ## 1. **Modeling**
 
+### 2D Modeling
+
 At first glance, most people watching movies like Frozen are focused in the visual, characters' storytelling, seems like a purely creative artistic endeavor. This is especially true to viewers without mathematics background as the process involving math behind the scenes is intimidating, which is understandable.
 
 What if I get to tell you the math behind these animations, we already have access to some of it in high school? Yes, geometry. Geometry is involved in a character's defined shape, characteristics, their background size, their clothes, and so on. The idea is to create a balanced basic shape of a character, before adding more touch for their final design. This process also made the characters' models stay consistent on screen.
@@ -14,6 +16,7 @@ What if I get to tell you the math behind these animations, we already have acce
 
 _Geometry behind Lion King's characters, extracted from https://www.ideasanimation.net/top-5-ways-animators-use-math/_
 
+### 3D Modeling
 
 When it comes to 3D modeling, the progress behind is a bit more complicated. It involves between 2 techniques, Polygonal and Nurbs:
 
@@ -52,10 +55,13 @@ After applying Catmull-Clark Subdivision, the character's surface is much smooth
 
 
 
+![image](https://github.com/user-attachments/assets/98f033be-7df4-4549-b814-b60d8123395b)
 
-
-
+_"Musique non stop" (Kraftwerk, Rebecca Allen, 1988)_ extracted from https://www.calgran.net/upf/recursos/ima_dig/_2_/estampes/d1_4.html . T_his image _
+_is the work of art by Rebecca Allen involved the development of facial animation software in order to bring the mannequins to life._ 
 ## 2. **Animation and Motion**
+
+### Coordinate Geometry
 
 Let's say the animators finished the characters' design to their liking, it cannot be called an animation without the characters moving by themselves right? It is certainly very time-consuming to draw every frame by hand without help of computers, and often can be more expensive in development as well. Yes, the original Tom & Jerry created by animators William Hanna and Joseph Barbera were all hand drawn, which still a timeless masterpiece until this day. However, it is not commercially viable given today's standard of how fast studios releasing new movies.
 
@@ -100,6 +106,8 @@ Let's give another example: In Toy Story 1995, some of us might remember the sce
 
 _A frame captured in Scud chasing Woody and Buzz, Toy Story 1995_
 
+### Trigonometry and Ragdoll
+
 Back to the topic, in order to rotate a limb in 2D space, the rotation matrix is often used, which involves trigonometric functions. If a character's arm is attached to the shoulder and the wrist is being moved to a target location, the rotation of the arm relative to the shoulder can be calculated using:
                                                                  
                                                                x′=x⋅cos(θ)−y⋅sin(θ)
@@ -129,6 +137,14 @@ _Woody flopping while getting dragged by Scud was a result of ragdoll physics in
 
 ## 3. **Rendering and Lightning**
 
+### Rendering
+
+Mathematics plays a crucial role in rendering and lighting in animation by enabling the simulation of how light interacts with surfaces, materials, and cameras to generate realistic images.
+
+
+
+
+
 
 
 
@@ -137,6 +153,7 @@ _Woody flopping while getting dragged by Scud was a result of ragdoll physics in
 
 ## **Sources**
 
+Pharr, M., Jakob, W., and Humphreys, G. 2016. Physically Based Rendering: From Theory to Implementation. Cambridge, MA: Morgan Kaufmann.
 
 https://scholarworks.moreheadstate.edu/cgi/viewcontent.cgi?article=1036&context=student_scholarship_posters
 
