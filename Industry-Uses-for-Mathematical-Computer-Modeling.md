@@ -84,7 +84,7 @@ it passes over the imperfection.
 "Without an intervening structure, all of energy is transferred to the frame, 
 which moves in the same direction" as the wheel. 
 This can cause the tires to completely lose contact with the road. 
-And according to Newton, what comes up must, come down with the force of its weight due to gravity, 
+And according to Newton, what comes up, must come down with the force of its weight due to gravity, 
 $F_{w}=mg$ (Harris 2005). 
 
 Like so,
