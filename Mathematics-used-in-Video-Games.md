@@ -7,6 +7,7 @@ The most overlooked but important bit of math involves how to get color in the g
 The most important part of creating a video games is having your characters be where you want them to be. Whether that is an enemy on the ground walking side to side, or and enemy in the air flying up and down, it is important to make sure that they are moving how you want them to. "Animators use formulas to speed up and slow down creatures when they animate. These are called easing functions. One of the most commonly used easing functions uses squaring, where you multiply a number by itself. In animations, that number will be based on the time that has passed since the animation started:" (Denman, 2024)
 
 <img width="631" alt="Screenshot 2024-11-19 020328" src="https://github.com/user-attachments/assets/97c5676d-3ed5-4bd6-b5cb-03f16b22b790">
+(Denman, 2024)
 
 By adjusting each parameter in the equation, designers can "tailor the motion of objects to suit the needs of the game design and art direction" (Denman, 2024). This can also be used in conjunction with color to create a color changing effect over time. This simple equation creates the backbone for how objects move in a game.
 
@@ -14,6 +15,7 @@ By adjusting each parameter in the equation, designers can "tailor the motion of
 Difficulty creates challenge for the player. Developers don't want to make a game to easy because then people would find it boring, but they don't want to make it too hard because then people aren't going to want to play it. This situation becomes easy to solve using math. With games that use a leveling system, as the player progresses and gets stronger, so too should the enemies they encounter along the way. A simple way around this is from this equation:
 
 <img width="629" alt="Screenshot 2024-11-19 021850" src="https://github.com/user-attachments/assets/0a5d7de8-9bfd-434b-ae09-69b0af48d8fd">
+(Denman, 2024)
 
 This equations helps developers figure out how to scale enemies and items to where the player is. While difficulty can be achieved in a number of ways, this equation has created a starting point for designers to create a rewarding experience for the player. 
 
@@ -24,12 +26,12 @@ When you think of math in the 2D plane, the first thing you probably think about
 Simple line equations are equations that are in the form y=mx+b or some variant of that equation in the XY-plane. An easy way to see how these are used is if we look at a game called Super Mario Bros. This is one of the most popular video games ever made. Because it is a 2D game, we can look at it on the 2D plane. If we put a XY-plane over how Mario moves (like shown in the image below), we can see that his movements are just equations. When he runs left and right, he is moving along the X-Axis. When he jumps, he is moving along the Y-Axis. When he jumps while moving, he jumps in a parabola with the equation y=-x².
 
 ![image](https://github.com/user-attachments/assets/450f68b4-f77e-40f9-81b1-325c7b6c980f)
+(Pezzi, 2023)
 
 ### Trigonometry
 The Pythagorean Theorem, which is a² + b² = c² is vitally important when it comes to 2D games because it helps determine distance. Is the character close enough to the enemy to get hit? Is the character close enough to the "finish line" to complete the level? These are important questions that simple trigonometry can help solve. 
  
 ![](https://cdn-jbaml.nitrocdn.com/TslETkoQPZQfqKchqmbgIbVlJeZplxgv/assets/images/optimized/rev-bffe884/gamedesignskills.com/wp-content/uploads/2024/01/image3.png) 
-_The distance between two cartesian points is the [hypotenuse](https://en.wikipedia.org/wiki/Hypotenuse) of a right triangle._
 
 This one equations provides developers with important information about the characters placement on the screen relative to the things surrounding them. Without it, the game wouldn't know where anything was and in turn, the game would be a mess of everything going through each other. 
 
