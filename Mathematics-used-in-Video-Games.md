@@ -32,7 +32,7 @@ The Pythagorean Theorem, which is a² + b² = c² is vitally important when it c
 
 This one equations provides developers with important information about the characters placement on the screen relative to the things surrounding them. Without it, the game wouldn't know where anything was and in turn, the game would be a mess of everything going through each other. 
 
-## Math in 3D Video Games
+# Math in 3D Video Games
 Like with 2D videogames, we think of 3D video games as being in 3 Dimensions. This means the XYZ-plane. This extra added plane creates a lot more problems when trying to make a game. With an extra variable added, there can be more errors in the math behind the game, but now the room for new math has increased and in turn adds more equations and depth to what designers are able to create.
 
 ### Linear Algebra
@@ -42,6 +42,7 @@ Unlike with 2D video games, 3D video games means that you are no longer just loo
 
 This shows the difference between camera space and in game world space and how it is all linked together. "In a nutshell, we transform all objects in our 3D world by rotating and translating them so they are all positioned in relation to a camera object. At the end, we want a new coordinate system where the origin (0,0,0) is at the original camera eye-point looking at the z-axis. This camera transformation converts all the points of the 3D scene from one coordinate system (world space) to another coordinate system (camera space)." (Pezzi, 2023)
 This new coordinate system is what the player of the game will see. We are looking at the world through the first person point of view. This is vital to understanding how first person games see the environment.
+
 This is where Linear Algebra comes into play. The reason for this is because if we want to find this new coordinate system, we will have to transpose the matrix. We can do this by swapping the row and columns. That's it, we have now found the new coordinate system for what the first person view sees. This is the cornerstone to creating a first person game in a 3D environment.
 
 
