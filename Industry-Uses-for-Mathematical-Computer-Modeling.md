@@ -124,6 +124,11 @@ A link to the article by Bemar Automation for more detail:
 [4 Bar Rear Suspension](https://www.bremarauto.com/case-studies/4-bar-rear-suspension)
 
 ## References
+Car crash gif. (2018).
+ Retrieved November 18,2024, from https://giphy.com/gifs/crash-accident-car-xTiTnLJ2x3f2Q6LhCw 
+
+Green, K. (2012). 
+Retrieved November 18,2024, from http://citadel.sjfc.edu/faculty/kgreen/vector/Block1/plane/node6.html 
 
 Halliday, D., Resnick, R., & Walker, J. (2013). 
 Fundamentals of physics extended. New York, New York: Wiley. 
@@ -131,10 +136,11 @@ Fundamentals of physics extended. New York, New York: Wiley.
 Harris, W., & Hall-Geisler, K. (2005). How car suspensions work. 
 Retrieved November 18,2024, from https://auto.howstuffworks.com/car-suspension.htm 
 
-Richmond, M. (n.d.). Theory of damped harmonic motion. Retrieved November 18,2024, from http://spiff.rit.edu/classes/phys211/workshops/w13b/damped_theory.html 
+Richmond, M. (n.d.). Theory of damped harmonic motion. 
+Retrieved November 18,2024, from http://spiff.rit.edu/classes/phys211/workshops/w13b/damped_theory.html 
 
-Svjo. (2023). Retrieved November 18,2024, 
-from https://commons.wikimedia.org/wiki/File:Animated-mass-spring.gif 
+Svjo. (2023). 
+Retrieved from https://commons.wikimedia.org/wiki/File:Animated-mass-spring.gif 
 
 Training, R. (2024). 4 Bar Rear Suspension. Retrieved November 18,2024, 
 from https://www.bremarauto.com/case-studies/4-bar-rear-suspension 
