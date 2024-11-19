@@ -63,26 +63,25 @@ A slower spring would have its angular frequency decrease.
 
 The spring simulation provides a good teaching tool for an introductory physics or engineering course.
 The applications for this modeling can extend to the suspension of a car. 
-Such an animation gives a safe and insightful depiction to engineers 
+Such an animation provides a safe way to view a car's suspension and insightful depiction to engineers 
 allowing them to understand how the suspension operates in real time, reacts to stress, and more.
 
 ### 2.1 Suspension
 
-A car's suspension is to maximize the friction between the tires and the road surface, 
-to provide steering stability with good handling and to ensure the comfort of the passengers. 
-If a road was perfectly flat, with no irregularities, suspensions wouldn't be necessary. 
-But roads are far from flat. Even freshly paved highways have subtle imperfections that can interact with the wheels­ of a car. 
-It's these imperfections that apply forces to the wheels. According to [Newton's Laws of Motion], all forces have both magnitude and direction.
- A bump in the road causes the wheel to move up and down perpendicular to the road surface. 
-The magnitude, of course, depends on whether the wheel is striking a giant bump or a tiny speck. 
-Either way, the car wheel experiences a vertical acceleration as it passes over an imperfection.
-
-Without an intervening structure, all of the wheel's vertical energy is transferred to the frame, 
-which moves in the same direction. 
-In such a situation, the tires can lose contact with the road completely. 
-Then, under the downward force of gravity, the tires can slam back into the road surface. 
-What you need is a system that will absorb the energy of the vertically accelerated wheel, 
-allowing the frame and body to ride undisturbed while the tires follow bumps in the road.
+As Harris states in a How it Works Article, a car's suspension is supposed "to maximize 
+the friction between the tires and the road surface,
+to provide steering stability with good handling and to ensure the comfort of the passengers." 
+Imperfections, such as bumps, cracks, or rocks, on the road apply forces to the wheels. 
+A bump causes the wheel to move up and down in the normal direction of the road.
+The magnitude depends on how large the bump is.
+The wheel experiences an change of momentum in the road's norm direction as 
+it passes over the imperfection.
+"Without an intervening structure, all of energy is transferred to the frame, 
+which moves in the same direction" as the wheel. 
+This can cause the tires to completely lose contact with the road. 
+And according to Newton, what comes up must come down with the force of its weight due to gravity,
+$F_{w}=mg$. Also known as _Big Back Activities_.
+A Suspension system absorbs the energy caused from the bump. (Harris 2005)
 
 The study of the forces at work on a moving car is called vehicle dynamics.
 Most automobile engineers consider the dynamics of a moving car from two perspectives:
@@ -90,12 +89,14 @@ Most automobile engineers consider the dynamics of a moving car from two perspec
 * **Ride** A car's ability to smoothly.
 * **Handling** A car's ability to maneuver.
 
-These two characteristics can be further lead into road isolation, road holding and cornering.
+These two characteristics can be further led into road isolation, road holding and cornering.
 
-![Ride Handle](https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL2Nhci1zdXNwZW5zaW9uLXRhYmxlLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6ODI4fSwidG9Gb3JtYXQiOiJhdmlmIn19)
+![](https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL2Nhci1zdXNwZW5zaW9uLXRhYmxlLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6ODI4fX19)
+(Harris 2005)
 
-For more information on suspension go here:[https://auto.howstuffworks.com/car-suspension.htm](Car Suspension)
-
+We won't delve too deep into suspension as this wiki is about math in computer modeling. 
+Here is a link to the How it Works Article if you're interested: 
+[Car Suspension](https://auto.howstuffworks.com/car-suspension.htm)
 ### 2.2 Suspension Simulation
 
 ![Car suspension](https://www.bremarauto.com/images/portfolio/4bar-3.gif)
