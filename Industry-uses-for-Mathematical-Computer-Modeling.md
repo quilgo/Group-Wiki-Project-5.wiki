@@ -6,12 +6,12 @@ and the ability to simulate a system under different conditions.
 Models are able to depict simple systems, such as an oscillating spring, 
 or more complex systems, such as the suspension of a car. 
 
-## Oscillating Spring 
+## 1. Oscillating Spring 
 The obvious example for computer modeling is to pull from physics. 
 After all, physics is the study of natural phenomenon and describes the motion of objects. 
 For simplicity, take a look at Hooke's Law of Springs and follow the creation of a simulation of a spring moving back and forth.
 
-### Hooke's Law
+### 1.1. Hooke's Law
 Hooke's Law is the force of a spring is proportional to 
 the opposite of displacement of the spring, compressed or extended, 
 and the stiffness of the spring. Written as 
@@ -39,7 +39,7 @@ Renaming k over m as omega squared and only focusing on the simple general solut
 Phi is included as a phase shift or the motion beginning at a shifted position and omega is called the angular frequency, 
 the reciprocal of the time it takes to complete an oscillation multiplied by 2Pi. 
 
-### Spring Simulation
+### 1.2) Spring Simulation
 
 Now imagine a spring hanging from the ceiling with an object attached. 
 What would its motion look like? 
@@ -58,12 +58,12 @@ decreasing the mass allows an increase in the angular frequency making the sprin
 
 A slower spring would have its angular frequency decrease. 
 
-## Spring Application: Car Suspension
+## 2. Spring Application: Car Suspension
 
 The spring simulation provides a good teaching tool for an introductory physics or engineering course.
 The applications for this modeling can extend to the suspension of a car. Such an animation gives a safe and insightful depiction to engineers, allowing them to understand how the suspension operates in real time, reacts to stress, and the like.
 
-### Suspension
+### 2.1 Suspension
 
 A car's suspension is to maximize the friction between the tires and the road surface, 
 to provide steering stability with good handling and to ensure the comfort of the passengers. 
@@ -81,7 +81,7 @@ Then, under the downward force of [gravity], the tires can slam back into the ro
 What you need is a system that will absorb the energy of the vertically accelerated wheel, 
 allowing the frame and body to ride undisturbed while the tires follow bumps in the road.
 
-### Suspension Simulation
+### 2.2 Suspension Simulation
 
 ![Car suspension](https://www.bremarauto.com/images/portfolio/4bar-3.gif)
 _Ride and Roll Animations: Bremar Automotion modeling the ride and roll 
