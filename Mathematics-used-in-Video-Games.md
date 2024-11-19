@@ -45,6 +45,17 @@ This new coordinate system is what the player of the game will see. We are looki
 
 This is where Linear Algebra comes into play. The reason for this is because if we want to find this new coordinate system, we will have to transpose the matrix. We can do this by swapping the row and columns. That's it, we have now found the new coordinate system for what the first person view sees. This is the cornerstone to creating a first person game in a 3D environment.
 
+### Physics
+One of the most important math subject in 3D video games is physics. Without it, everything would just be flying around without any control. A few notable things that physics helps with is:
+1. Velocity - This is how fast you are moving and in what direction you are moving.
+    - In a game, this would be a bullet firing out of a gun. How fast is the bullet moving and where is it going towards.
+2. Acceleration - This is how your velocity is changing.
+    - In a game, this would be if the wind was pushing your character forwards.
+3. Gravity - This is the force that keeps us grounded.
+    - In a game, without gravity acting on your character, they would just be floating around in the space they are in.
+4. Momentum - This is what happens when the player stops moving.
+    - In a game, this is how quickly your character will stop moving and how far they might travel when they do stop moving.
+These 4 things will effect everything that is put into the video game. Whether it is the play you are controlling, another player, an enemy, or the environment, these create a more earthlike and realistic feel to the game. Without it, the game would be all over the place and wouldn't be able to function. Even one small change to one of these could completely mess up the whole game. If the gravity is too high, then the character wouldn't be able to move. If it is too low, then they would just float away. If the velocity is too high, then you wouldn't be able to track what is happening. That is why these are so important to what a video game plays and feels like to the player.
 
 ## Conclusion
 Math has played am important roll in the creation and improvement of video games. Without math, video games would not exist. Technology also plays a factor in how much math has been able to achieve in this field. As math advances, technology advances. As technology advances, the ways math can be used advances. This creates newer and better ways to make videogames. The future looks very promising for videogames because technology has only increased. This means that more and more advanced math will be able to be used to create marvelous works. The future looks bright for the evolution of math in video games.
