@@ -1,10 +1,10 @@
 # Introduction
 
 Computer modeling allows engineers and scientists to better understand a system by providing a visual representation of a system.
-The key advantage to computer models, as opposed to any other model type, is the representation of a system as time progresses 
+The key advantages to computer models, as opposed to any other model type, is the representation of a system as time progresses 
 and the ability to simulate a system under different conditions. 
 Models are able to depict simple systems, such as an oscillating spring, 
-or more complex systems, such as traffic flow. 
+or more complex systems, such as the suspension of a car. 
 
 ## Oscillating Spring 
 The obvious example for computer modeling is to pull from physics. 
@@ -39,6 +39,8 @@ Renaming k over m as omega squared and only focusing on the simple general solut
 Phi is included as a phase shift or the motion beginning at a shifted position and omega is called the angular frequency, 
 the reciprocal of the time it takes to complete an oscillation multiplied by 2Pi. 
 
+### Spring Simulation
+
 Now imagine a spring hanging from the ceiling with an object attached. 
 What would its motion look like? 
 From the position we can tell it is oscillating, so a programmer only needs to define variables in some software and let it run like so,
@@ -56,9 +58,30 @@ decreasing the mass allows an increase in the angular frequency making the sprin
 
 A slower spring would have its angular frequency decrease. 
 
-## Spring Applications: Car Suspension
+## Spring Application: Car Suspension
+
 The spring simulation provides a good teaching tool for an introductory physics or engineering course.
-The applications for this are modeling more complex systems such as suspension of a car.
+The applications for this modeling can extend to the suspension of a car. Such an animation gives a safe and insightful depiction to engineers, allowing them to understand how the suspension operates in real time, reacts to stress, and the like.
+
+### Suspension
+
+A car's suspension is to maximize the friction between the tires and the road surface, 
+to provide steering stability with good handling and to ensure the comfort of the passengers. 
+If a road was perfectly flat, with no irregularities, suspensions wouldn't be necessary. 
+But roads are far from flat. Even freshly paved highways have subtle imperfections that can interact with the wheels­ of a car. 
+It's these imperfections that apply forces to the wheels. According to [Newton's Laws of Motion], all forces have both magnitude and direction.
+ A bump in the road causes the wheel to move up and down perpendicular to the road surface. 
+The magnitude, of course, depends on whether the wheel is striking a giant bump or a tiny speck. 
+Either way, the car wheel experiences a vertical acceleration as it passes over an imperfection.
+
+Without an intervening structure, all of the wheel's vertical energy is transferred to the frame, 
+which moves in the same direction. 
+In such a situation, the tires can lose contact with the road completely. 
+Then, under the downward force of [gravity], the tires can slam back into the road surface. 
+What you need is a system that will absorb the energy of the vertically accelerated wheel, 
+allowing the frame and body to ride undisturbed while the tires follow bumps in the road.
+
+### Suspension Simulation
 
 ![Car suspension](https://www.bremarauto.com/images/portfolio/4bar-3.gif)
 _Ride and Roll Animations: Bremar Automotion modeling the ride and roll 
@@ -68,9 +91,12 @@ Bremar Automotion used Altair MotionSolve, a Multi Body Dynamics (MBD) simulatio
 analyze the triangulated 4 bar rear suspension systems to provide some guidelines 
 around the strength of the arms and the loads that go into the chassis for Cartech. 
 
+![Car moving](https://www.bremarauto.com/images/portfolio/4bar-5.gif)
+_Low Speed Ramp Animation_ (Training 2024).
+
+
 A link to the article by Bemar Automation: 
 [4 Bar Rear Suspension](https://www.bremarauto.com/case-studies/4-bar-rear-suspension)
-
 
 ## References
 
@@ -82,7 +108,8 @@ Retrieved November 18,2024, from https://auto.howstuffworks.com/car-suspension.h
 
 Richmond, M. (n.d.). Theory of damped harmonic motion. Retrieved November 18,2024, from http://spiff.rit.edu/classes/phys211/workshops/w13b/damped_theory.html 
 
-Svjo. (2023). Retrieved from https://commons.wikimedia.org/wiki/File:Animated-mass-spring.gif 
+Svjo. (2023). Retrieved November 18,2024, 
+from https://commons.wikimedia.org/wiki/File:Animated-mass-spring.gif 
 
 Training, R. (2024). 4 Bar Rear Suspension. Retrieved November 18,2024, 
 from https://www.bremarauto.com/case-studies/4-bar-rear-suspension 
