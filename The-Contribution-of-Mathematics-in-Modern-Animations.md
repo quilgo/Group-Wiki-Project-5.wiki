@@ -14,7 +14,7 @@ What if I get to tell you the math behind these animations, we already have acce
 
 ![image](https://github.com/user-attachments/assets/88c0d8b3-fa3a-4386-958c-58de20e0212a)
 
-_Geometry behind Lion King's characters, extracted from https://www.ideasanimation.net/top-5-ways-animators-use-math/_
+_Geometry behind Lion King's characters, source: https://www.ideasanimation.net/top-5-ways-animators-use-math/_
 
 ### 3D Modeling
 
@@ -26,7 +26,7 @@ When it comes to 3D modeling, the progress behind is a bit more complicated. It 
 
 ![image](https://github.com/user-attachments/assets/545d1b7f-77c5-4054-9ada-2ac80fdbd6a8)
 
-_Extracted from_ https://scholarworks.moreheadstate.edu/cgi/viewcontent.cgi?article=1036&context=student_scholarship_posters
+_Source:_ https://scholarworks.moreheadstate.edu/cgi/viewcontent.cgi?article=1036&context=student_scholarship_posters
 
 
  Uses control points connected by splines to create curves. NURBS modeling is often used in movies, architecture, and product design.
@@ -49,7 +49,7 @@ Here is an example of difference before subdivision and after subdivision:
 ![image](https://github.com/user-attachments/assets/a89caefd-dc08-45d8-b109-7366c1a8650c)
 ![image](https://github.com/user-attachments/assets/563ff839-bb3b-4fd0-baf0-b6b818cb92f4)
 
-_Example using Autodesk Maya program, extracted from_ https://scholarworks.moreheadstate.edu/cgi/viewcontent.cgi?article=1036&context=student_scholarship_posters
+_Example using Autodesk Maya program, source:_ https://scholarworks.moreheadstate.edu/cgi/viewcontent.cgi?article=1036&context=student_scholarship_posters
 
 After applying Catmull-Clark Subdivision, the character's surface is much smoother, better in telling the characteristic and design of their facial. 
 
@@ -65,13 +65,13 @@ Since computers don't appreciate art like artists do, only computation will get 
 
 ![image](https://github.com/user-attachments/assets/5fb4425a-d9df-400a-89c0-86cbd5e8785b)
 
-_Extracted from https://www.geeksforgeeks.org/coordinate-geometry/_
+_Source: https://www.geeksforgeeks.org/coordinate-geometry/_
 
 Coordinate geometry acts as a bridge to connect between art and computer technologies, using x to describe how wide a subject is to the right, with y tells how tall that subject. The coordinates will dictate how the subject's location at any given time, and how big or small the subject will display with a simple division or multiplication.
 
 ![image](https://github.com/user-attachments/assets/01bfbc38-13dc-412b-9985-356978993005)
 
-_The provided coordinates can tell us and computers both where Woody is at any instant of time. Extracted from https://ed.ted.com/lessons/pixar-the-math-behind-the-movies-tony-derose by Tony Derose_
+_The provided coordinates can tell us and computers both where Woody is at any instant of time. Source: https://ed.ted.com/lessons/pixar-the-math-behind-the-movies-tony-derose by Tony Derose_
 
 But then here come the question: How can a subject move around and rotate its body? That's when _**Trigonometry**_ comes onto the stage. When animating objects or characters, rotations are often modeled using angles, and trigonometric functions describe how objects move along circular arcs. For example, a rotating object can be described by:
 
@@ -123,7 +123,7 @@ Going deeper in the concept of _**rigging**_ as previously mentioned, the more c
 
 ![image](https://github.com/user-attachments/assets/4f3047c5-3b0b-43e4-b8ca-dfc81b7e38e9)
 
-_The comparison between a doll with active ragdoll physics and one with normal physics, extracted from_ https://forums.unrealengine.com/t/batman-arkham-series-active-ragdoll-animation-system/37897
+_The comparison between a doll with active ragdoll physics and one with normal physics, source:_ https://forums.unrealengine.com/t/batman-arkham-series-active-ragdoll-animation-system/37897
 
 Ragdoll physics enhances the realism of character animations by allowing bodies to react naturally to forces such as gravity, collisions, and impacts. The difference is very significant, as an active ragdoll was more reactive compare to the normal one. This is a significant improvement over traditional methods, where animators would need to manually animate such movements (Tom and Jerry, Looney Tunes, movies that were completely hand drawn ). Instead of manually animating each frame of a character’s fall, collapse, or reaction to an impact, ragdoll physics allows the system to automatically simulate these behaviors based on the environment and physical interactions, saving animators considerable amount of time to animate every single frame of impact(Mulley, G., & Bittarelli, M. (2007)).
 
@@ -139,26 +139,53 @@ Mathematics plays a crucial role in rendering and lighting in animation by enabl
 
 Rendering prefers the process of simulating how light interacts with 3D objects in a scene and calculating how these interactions affect the appearance of surfaces, shadows, reflections, and transparencies. This process is computationally intensive and may take from seconds to hours per frame, depending on the complexity of the scene and the quality settings used.
 
+![image](https://github.com/user-attachments/assets/98f033be-7df4-4549-b814-b60d8123395b)
+
+_"Musique non stop" (Kraftwerk, Rebecca Allen, 1988)_ source: https://www.calgran.net/upf/recursos/ima_dig/_2_/estampes/d1_4.html . _This image is the work of art by Rebecca Allen involved the development of facial animation software in order to bring the mannequins to life. It is fascinating to see the amount of polygons managed to capture the personalities of Kraftwerk members and essence of their image on computer software._
+
+
 In essence, rendering turns a digital 3D model into a visible, realistic image or animation that can be viewed on a screen. The result could be anything from a highly stylized cartoon to a photorealistic scene in a movie or video game.
 
 ![image](https://github.com/user-attachments/assets/c6f214d2-1cea-4e0f-b626-cde03e065a7c)
 
-_The road to point Reyes (1983) by Lucasfilm (which later became Pixar), is an example of a high-resolution photorealistic image created using a computer. It marked an important milestone toward the creation of computer-generated digital films. Extracted from_ https://www.calgran.net/upf/recursos/ima_dig/_2_/estampes/d3_1.html
+_The road to point Reyes (1983) by Lucasfilm (which later became Pixar), is an example of a high-resolution photorealistic image created using a computer. It marked an important milestone toward the creation of computer-generated digital films. Source:_ https://www.calgran.net/upf/recursos/ima_dig/_2_/estampes/d3_1.html
 
 How does rendering works in 3D actually? It involves breaking down complex shapes in a scene using polygons and squares, simulating how light interacts with 3D objects in a scene. This process is computationally intensive and may take from seconds to hours per frame, depending on the complexity of the scene and the quality settings used, also called _**ray tracing**_.
 
-Ray tracing works by simulating the path of light as it strikes objects and bounces off or passes through them. The method simulates light that behaves very similarly to how light behaves in the real world, resulting in more natural, realistic images. The great
+### Lightning
 
-![image](https://github.com/user-attachments/assets/98f033be-7df4-4549-b814-b60d8123395b)
+Ray tracing works by simulating the path of light as it strikes objects and bounces off or passes through them. The method simulates light that behaves very similarly to how light behaves in the real world, resulting in more natural, realistic images. What is the math behind this process actually? _**Linear Algebra**_, our beloved. Linear algebra introduces vector operations (dot and cross product particularly), in which the computers heavily rely on in order to correctly simulate the lightning. 
 
-_"Musique non stop" (Kraftwerk, Rebecca Allen, 1988)_ extracted from https://www.calgran.net/upf/recursos/ima_dig/_2_/estampes/d1_4.html . _This image is the work of art by Rebecca Allen involved the development of facial animation software in order to bring the mannequins to life. It is fascinating to see the amount of polygons managed to capture the personalities of Kraftwerk members and essence of their image on computer software._
+The dot product is arguably one of the most important operations when it comes to ray tracing, as it is used to calculate light and surface (angle between vectors), while determine the lightning's intensity.
 
+The dot product between vectors a and b can be calculate as: 
 
+                                                           a⋅b=∣a∣⋅∣b∣⋅cos(θ)
+
+Where:
+
+∣a∣ and ∣b∣ are the magnitudes of vectors a and b
+
+θ is the angle between the two vectors.
+
+The result from dot product gives computer software the necessary understanding of how the intense and what direction should the light be. If the result is positive, the vectors point roughly at the same direction, producing a favorable light angle. On the other hand, if the result is zero, the light will be parallel, creating no reflection. Lastly, a negative result, the vectors will be pointing in negative direction. 
+
+Coordinate transformations are also extremely important which means you need to understand coordinate frames and the matrix algebra underneath the transformation. Matrix operations are widely used in ray tracing to transform objects and camera views in 3D space. Common transformations include translation, rotation, and scaling:
+
+![image](https://github.com/user-attachments/assets/0eb90fbd-bda4-44aa-893c-5f387112e6f3)
+
+_An example of matrices, source:_ http://www.c-jump.com/bcc/common/Talk3/Math/Matrices/Matrices.html
+
+This allows objects in the scene to be positioned, oriented, and scaled according to the camera's viewpoint.
+
+![image](https://github.com/user-attachments/assets/5731f0cb-7fd5-46c3-abfe-3102da93058f)
+
+The comparison between ray tracing on and off, it can be a tremendous difference which enhance the viewers' immersion in the movie. Source: https://www.howtogeek.com/ray-tracing-isnt-a-gimmick-its-a-way-bigger-deal-than-you-think/
 
 # **Conclusion**
 
 
-## **Sources**
+## **References**
 
 Pharr, M., Jakob, W., and Humphreys, G. 2016. Physically Based Rendering: From Theory to Implementation. Cambridge, MA: Morgan Kaufmann.
 
