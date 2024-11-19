@@ -55,10 +55,6 @@ After applying Catmull-Clark Subdivision, the character's surface is much smooth
 
 
 
-![image](https://github.com/user-attachments/assets/98f033be-7df4-4549-b814-b60d8123395b)
-
-_"Musique non stop" (Kraftwerk, Rebecca Allen, 1988)_ extracted from https://www.calgran.net/upf/recursos/ima_dig/_2_/estampes/d1_4.html . T_his image _
-_is the work of art by Rebecca Allen involved the development of facial animation software in order to bring the mannequins to life._ 
 ## 2. **Animation and Motion**
 
 ### Coordinate Geometry
@@ -137,14 +133,25 @@ _Woody flopping while getting dragged by Scud was a result of ragdoll physics in
 
 ## 3. **Rendering and Lightning**
 
-### Rendering
-
 Mathematics plays a crucial role in rendering and lighting in animation by enabling the simulation of how light interacts with surfaces, materials, and cameras to generate realistic images.
 
+### Rendering
 
+Rendering prefers the process of simulating how light interacts with 3D objects in a scene and calculating how these interactions affect the appearance of surfaces, shadows, reflections, and transparencies. This process is computationally intensive and may take from seconds to hours per frame, depending on the complexity of the scene and the quality settings used.
 
+In essence, rendering turns a digital 3D model into a visible, realistic image or animation that can be viewed on a screen. The result could be anything from a highly stylized cartoon to a photorealistic scene in a movie or video game.
 
+![image](https://github.com/user-attachments/assets/c6f214d2-1cea-4e0f-b626-cde03e065a7c)
 
+_The road to point Reyes (1983) by Lucasfilm (which later became Pixar), is an example of a high-resolution photorealistic image created using a computer. It marked an important milestone toward the creation of computer-generated digital films. Extracted from_ https://www.calgran.net/upf/recursos/ima_dig/_2_/estampes/d3_1.html
+
+How does rendering works in 3D actually? It involves breaking down complex shapes in a scene using polygons and squares, simulating how light interacts with 3D objects in a scene. This process is computationally intensive and may take from seconds to hours per frame, depending on the complexity of the scene and the quality settings used, also called _**ray tracing**_.
+
+Ray tracing works by simulating the path of light as it strikes objects and bounces off or passes through them. The method simulates light that behaves very similarly to how light behaves in the real world, resulting in more natural, realistic images.
+
+![image](https://github.com/user-attachments/assets/98f033be-7df4-4549-b814-b60d8123395b)
+
+_"Musique non stop" (Kraftwerk, Rebecca Allen, 1988)_ extracted from https://www.calgran.net/upf/recursos/ima_dig/_2_/estampes/d1_4.html . _This image is the work of art by Rebecca Allen involved the development of facial animation software in order to bring the mannequins to life. It is fascinating to see the amount of polygons managed to capture the personalities of Kraftwerk members and essence of their image on computer software._
 
 
 
