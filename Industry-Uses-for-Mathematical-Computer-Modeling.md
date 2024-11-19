@@ -36,7 +36,7 @@ Renaming k over m as omega squared and only focusing on the simple general solut
 ![Oscillatory solution](http://spiff.rit.edu/classes/phys211/workshops/w13b/eqn_c.gif)
 (Richmond). 
 
-$\phi$ is included as a phase shift or the motion beginning at a shifted position and $\omega$ is called the angular frequency, 
+So $\phi$ is included as a phase shift or the motion beginning at a shifted position and $\omega$ is called the angular frequency, 
 the reciprocal of the time it takes to complete an oscillation multiplied by $2\pi$. 
 $\overrightarrow{A}$ vector is some amplitude in some direction. Making the oscillation either bigger or smaller. (Halliday et al. 2013)
 
@@ -80,9 +80,21 @@ Either way, the car wheel experiences a vertical acceleration as it passes over 
 Without an intervening structure, all of the wheel's vertical energy is transferred to the frame, 
 which moves in the same direction. 
 In such a situation, the tires can lose contact with the road completely. 
-Then, under the downward force of [gravity], the tires can slam back into the road surface. 
+Then, under the downward force of gravity, the tires can slam back into the road surface. 
 What you need is a system that will absorb the energy of the vertically accelerated wheel, 
 allowing the frame and body to ride undisturbed while the tires follow bumps in the road.
+
+The study of the forces at work on a moving car is called vehicle dynamics.
+Most automobile engineers consider the dynamics of a moving car from two perspectives:
+
+* **Ride** A car's ability to smoothly.
+* **Handling** A car's ability to maneuver.
+
+These two characteristics can be further lead into road isolation, road holding and cornering.
+
+![Ride Handle](https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL2Nhci1zdXNwZW5zaW9uLXRhYmxlLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6ODI4fSwidG9Gb3JtYXQiOiJhdmlmIn19)
+
+For more information on suspension go here:[https://auto.howstuffworks.com/car-suspension.htm](Car Suspension)
 
 ### 2.2 Suspension Simulation
 
