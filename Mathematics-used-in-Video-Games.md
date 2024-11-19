@@ -57,10 +57,12 @@ One of the most important math subject in 3D video games is physics. Without it,
     - In a game, this is how quickly your character will stop moving and how far they might travel when they do stop moving.
 These 4 things will effect everything that is put into the video game. Whether it is the play you are controlling, another player, an enemy, or the environment, these create a more earthlike and realistic feel to the game. Without it, the game would be all over the place and wouldn't be able to function. Even one small change to one of these could completely mess up the whole game. If the gravity is too high, then the character wouldn't be able to move. If it is too low, then they would just float away. If the velocity is too high, then you wouldn't be able to track what is happening. That is why these are so important to what a video game plays and feels like to the player.
 
-## Conclusion
+# Conclusion
 Math has played am important roll in the creation and improvement of video games. Without math, video games would not exist. Technology also plays a factor in how much math has been able to achieve in this field. As math advances, technology advances. As technology advances, the ways math can be used advances. This creates newer and better ways to make videogames. The future looks very promising for videogames because technology has only increased. This means that more and more advanced math will be able to be used to create marvelous works. The future looks bright for the evolution of math in video games.
 
 ## References
+
+Brazie, A. (2024a, September 28). How does video game physics work. Game Design Skills. https://gamedesignskills.com/game-development/video-game-physics/ 
 
 Brazie, A. (2024, September 28). How video game math works in game development. Game Design Skills. https://gamedesignskills.com/game-development/video-game-math/ 
 
