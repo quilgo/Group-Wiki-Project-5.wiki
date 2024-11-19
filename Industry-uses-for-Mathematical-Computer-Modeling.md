@@ -14,14 +14,14 @@ For simplicity, take a look at Hooke's Law of Springs and follow the creation of
 ### 1.1 Hooke's Law
 Hooke's Law is the force of a spring is proportional to 
 the opposite of displacement of the spring, compressed or extended, 
-and the stiffness of the spring. Written as 
+and the stiffness of the spring. The magnitude is written as 
 
-**F = -kx.** (Halliday et al. 2013)
+$F = kx$. (Halliday et al. 2013)
 * **F** The force of the spring. 
 * **k** The spring constant or stiffness.
 * **x** The displacement in space. 
 
-The negative is to indicate the force will act in the opposite direction of the displacement 
+The vector form is written with a negative to indicate the force will act in the opposite direction of the displacement 
 which means the spring will resist changes to itself.
 Note the force may be written as the second time derivative of position by the mass (m) like so,
 
@@ -61,7 +61,9 @@ A slower spring would have its angular frequency decrease.
 ## 2. Car Suspension (Under Construction)
 
 The spring simulation provides a good teaching tool for an introductory physics or engineering course.
-The applications for this modeling can extend to the suspension of a car. Such an animation gives a safe and insightful depiction to engineers, allowing them to understand how the suspension operates in real time, reacts to stress, and the like.
+The applications for this modeling can extend to the suspension of a car. 
+Such an animation gives a safe and insightful depiction to engineers 
+allowing them to understand how the suspension operates in real time, reacts to stress, and more.
 
 ### 2.1 Suspension
 
@@ -92,10 +94,11 @@ analyze the triangulated 4 bar rear suspension systems to provide some guideline
 around the strength of the arms and the loads that go into the chassis for Cartech. 
 
 ![Car moving](https://www.bremarauto.com/images/portfolio/4bar-5.gif)
+
 _Low Speed Ramp Animation_ (Training 2024).
 
 
-A link to the article by Bemar Automation: 
+A link to the article by Bemar Automation for more detail: 
 [4 Bar Rear Suspension](https://www.bremarauto.com/case-studies/4-bar-rear-suspension)
 
 ## References
