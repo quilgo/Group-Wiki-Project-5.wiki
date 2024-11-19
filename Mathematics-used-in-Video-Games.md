@@ -8,6 +8,12 @@ This is a 2D game made in 1985. If we put a XY-plane over how Mario moves (like 
 ![image](https://github.com/user-attachments/assets/450f68b4-f77e-40f9-81b1-325c7b6c980f)
 
 ## Math in 3D Video Games
+Like with 2D videogames, we think of 3D video games as being in 3 Dimensions. This means the XYZ-plane.
+### The Struggles of the 3rd Dimension
+Unlike with 2D video games, 3D video games means that you are no longer just looking at the screen as your character moves left or right. Now the person paying the game gets to move in all directions and look all around them. This creates difficulties when trying to implement new math into the game. Take the image below for example.
 ![](https://pikuma.com/images/blog/math-for-game-developers/camera-transformation.gif)
+This shows the difference between camera space and in game world space and how it is all linked together. "In a nutshell, we transform all objects in our 3D world by rotating and translating them so they are all positioned in relation to a camera object. At the end, we want a new coordinate system where the origin (0,0,0) is at the original camera eye-point looking at the z-axis. This camera transformation converts all the points of the 3D scene from one coordinate system (world space) to another coordinate system (camera space).
 ## Math in Virtual Reality
 ## Conclusion
+## References
+Pezzi, G. (2023, January 31). Fundamental math for game developers. Pikuma RSS. https://pikuma.com/blog/math-for-game-developers 
