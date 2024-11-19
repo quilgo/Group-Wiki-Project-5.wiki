@@ -127,13 +127,13 @@ and to find a solution
 $`\frac{\partial \mathcal{L}}{\partial x}-\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial \dot{x}} = 0`$ 
 must be solved.
 
-Bremar Automotion first modeled the ride and roll characteristics of a 4 Bar Rear Suspension system
+Bremar Automotion first modeled the ride and roll characteristics of a 4 Bar Rear Suspension system (Training 2024).
 
 ![Car suspension](https://www.bremarauto.com/images/portfolio/4bar-3.gif)
 
 _Ride and Roll Animations_ (Training 2024).
 
-Followed by modeling the rest of the car and analyzing the suspension under varying condition such as cornering and taking a ramp.
+Followed by modeling the rest of the car and analyzing the suspension under varying condition such as cornering and taking a ramp (Training 2024).
 
 ![Car moving](https://www.bremarauto.com/images/portfolio/4bar-5.gif)
 
@@ -145,7 +145,7 @@ A link to the article by Bemar Automation for more detail:
 Bremar ran different simulations multiple times, each time varying parameters and conditions, 
 and observing the suspension reaction as time progress.
 Computer modeling allowed Bremar to analysis the suspension system in a way 
-that was cost effective and controllable without needing to build a full-scale model.
+that was cost effective and controllable without needing to build a full-scale model (Training 2024).
 
 # Conclusion
 
