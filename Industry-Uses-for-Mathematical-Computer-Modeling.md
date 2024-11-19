@@ -72,18 +72,25 @@ As Harris states in a How it Works Article, a car's suspension is supposed "to m
 the friction between the tires and the road surface,
 to provide steering stability with good handling and to ensure the comfort of the passengers." 
 Imperfections, such as bumps, cracks, or rocks, on the road apply forces to the wheels. 
-A bump causes the wheel to move up and down in the normal direction of the road.
+A bump causes the wheel to move up and down in the normal direction of the road (Harris 2005).
+
+![norm](http://citadel.sjfc.edu/faculty/kgreen/vector/Block1/plane/plane_cont.gif) 
+(Green 2012).
+
 The magnitude depends on how large the bump is.
 The wheel experiences an change of momentum in the road's norm direction as 
 it passes over the imperfection.
 "Without an intervening structure, all of energy is transferred to the frame, 
 which moves in the same direction" as the wheel. 
 This can cause the tires to completely lose contact with the road. 
-And according to Newton, what comes up must come down with the force of its weight due to gravity,
-$F_{w}=mg$. Also known as _Big Back Activities_.
-A Suspension system absorbs the energy caused from the bump. (Harris 2005)
+And according to Newton, what comes up must, come down with the force of its weight due to gravity, 
+$F_{w}=mg$. Like so,
 
-The study of the forces at work on a moving car is called vehicle dynamics.
+![Bump](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTdjcXFqcGFyNWNhaGVscmNjYnd5dGY5MWZkMGFvZXZwd3FhbW55cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xTiTnLJ2x3f2Q6LhCw/giphy.webp) (Car 2018).
+
+A Suspension system absorbs the energy caused by the bump (Harris 2005).
+
+The study of the forces at work on a moving car is called **vehicle dynamics**.
 Most automobile engineers consider the dynamics of a moving car from two perspectives:
 
 * **Ride** A car's ability to smoothly.
@@ -97,6 +104,7 @@ These two characteristics can be further led into road isolation, road holding a
 We won't delve too deep into suspension as this wiki is about math in computer modeling. 
 Here is a link to the How it Works Article if you're interested: 
 [Car Suspension](https://auto.howstuffworks.com/car-suspension.htm)
+
 ### 2.2 Suspension Simulation
 
 ![Car suspension](https://www.bremarauto.com/images/portfolio/4bar-3.gif)
