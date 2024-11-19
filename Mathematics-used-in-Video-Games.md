@@ -29,6 +29,7 @@ Simple line equations are equations that are in the form y=mx+b or some variant 
 The Pythagorean Theorem, which is a² + b² = c² is vitally important when it comes to 2D games because it helps determine distance. Is the character close enough to the enemy to get hit? Is the character close enough to the "finish line" to complete the level? These are important questions that simple trigonometry can help solve. 
  
 ![](https://cdn-jbaml.nitrocdn.com/TslETkoQPZQfqKchqmbgIbVlJeZplxgv/assets/images/optimized/rev-bffe884/gamedesignskills.com/wp-content/uploads/2024/01/image3.png) 
+_The distance between two cartesian points is the [hypotenuse](https://en.wikipedia.org/wiki/Hypotenuse) of a right triangle._
 
 This one equations provides developers with important information about the characters placement on the screen relative to the things surrounding them. Without it, the game wouldn't know where anything was and in turn, the game would be a mess of everything going through each other. 
 
@@ -55,6 +56,7 @@ One of the most important math subject in 3D video games is physics. Without it,
     - In a game, without gravity acting on your character, they would just be floating around in the space they are in.
 4. Momentum - This is what happens when the player stops moving.
     - In a game, this is how quickly your character will stop moving and how far they might travel when they do stop moving.
+
 These 4 things will effect everything that is put into the video game. Whether it is the play you are controlling, another player, an enemy, or the environment, these create a more earthlike and realistic feel to the game. Without it, the game would be all over the place and wouldn't be able to function. Even one small change to one of these could completely mess up the whole game. If the gravity is too high, then the character wouldn't be able to move. If it is too low, then they would just float away. If the velocity is too high, then you wouldn't be able to track what is happening. That is why these are so important to what a video game plays and feels like to the player.
 
 # Conclusion
