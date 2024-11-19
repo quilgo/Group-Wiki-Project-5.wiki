@@ -1,8 +1,9 @@
 # Introduction
 
 Computer modeling allows engineers and scientists to better understand a system by providing a visual representation of a system.
-The key advantages to computer models, as opposed to any other model type, is the representation of a system as time progresses 
-and the ability to simulate a system under different conditions. 
+The key advantages to computer models, as opposed to any other model type, 
+is the representation of a system as time progresses and the ability to simulate a system under 
+different conditions that are cost effective and immediately controllable. 
 Models are able to depict simple systems, such as an oscillating spring, 
 or more complex systems, such as the suspension of a car. 
 
@@ -107,21 +108,42 @@ Here is a link to the How it Works Article if you're interested:
 
 ### 2.2 Suspension Simulation
 
-![Car suspension](https://www.bremarauto.com/images/portfolio/4bar-3.gif)
-_Ride and Roll Animations: Bremar Automotion modeling the ride and roll 
-characteristics of a 4 Bar Rear Suspension system_ (Training 2024).
+Take a look at a specific case of when modeling was used. 
 
 Bremar Automotion used Altair MotionSolve, a Multi Body Dynamics (MBD) simulation package to 
 analyze the triangulated 4 bar rear suspension systems to provide some guidelines 
-around the strength of the arms and the loads that go into the chassis for Cartech. 
+around the strength of the arms and the loads that go into the chassis for Cartech (Training 2024).
+
+The MBD normally uses either equations of motions are derived from the Newton-Euler equations or Lagrange’s equations.
+
+Newton-Euler equations are
+ $`\overrightarrow{F} = m\overrightarrow{a} = m\dot{\overrightarrow{v}} = m\ddot{\overrightarrow{x}} = \dot{\overrightarrow{p}}`$, 
+with the dot indicating a time derivative and p is the momentum.
+The Lagrangian is the sum of the energies, 
+$`\mathcal{L} = K+U`$, 
+and to find a solution 
+$`\frac{\partial \mathcal{L}}{\partial x}-\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial \dot{x}} = 0`$ 
+must be solved.
+
+Bremar Automotion first modeled the ride and roll characteristics of a 4 Bar Rear Suspension system
+
+![Car suspension](https://www.bremarauto.com/images/portfolio/4bar-3.gif)
+
+_Ride and Roll Animations_ (Training 2024).
+
+Followed by modeling the rest of the car and analyzing the suspension under varying condition such as cornering and taking a ramp.
 
 ![Car moving](https://www.bremarauto.com/images/portfolio/4bar-5.gif)
 
 _Low Speed Ramp Animation_ (Training 2024).
 
-
 A link to the article by Bemar Automation for more detail: 
 [4 Bar Rear Suspension](https://www.bremarauto.com/case-studies/4-bar-rear-suspension)
+
+Bremar ran different simulations multiple times, each time varying parameters and conditions, 
+and observing the suspension reaction as time progress.
+Computer modeling allowed Bremar to analysis the suspension system in a way 
+that was cost effective and controllable without needing to build a full-scale model.
 
 ## References
 Car crash gif. (2018).
