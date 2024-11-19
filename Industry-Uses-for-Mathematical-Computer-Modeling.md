@@ -85,7 +85,9 @@ it passes over the imperfection.
 which moves in the same direction" as the wheel. 
 This can cause the tires to completely lose contact with the road. 
 And according to Newton, what comes up must, come down with the force of its weight due to gravity, 
-$F_{w}=mg$. Like so,
+$F_{w}=mg$ (Harris 2005). 
+
+Like so,
 
 ![Bump](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTdjcXFqcGFyNWNhaGVscmNjYnd5dGY5MWZkMGFvZXZwd3FhbW55cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xTiTnLJ2x3f2Q6LhCw/giphy.webp) (Car 2018).
 
