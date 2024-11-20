@@ -121,8 +121,8 @@ The MBD normally uses either equations of motions are derived from the Newton-Eu
 Newton-Euler equations are
  $`\overrightarrow{F} = m\overrightarrow{a} = m\dot{\overrightarrow{v}} = m\ddot{\overrightarrow{x}} = \dot{\overrightarrow{p}}`$, 
 with the dot indicating a time derivative and p is the momentum.
-The Lagrangian is the sum of the energies, 
-$`\mathcal{L} = K+U`$, 
+The Lagrangian is the difference of the energies, 
+$`\mathcal{L} = K-U`$, 
 and to find a solution 
 $`\frac{\partial \mathcal{L}}{\partial x}-\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial \dot{x}} = 0`$ 
 must be solved.
