@@ -129,13 +129,13 @@ must be solved.
 
 Bremar Automotion first modeled the ride and roll characteristics of a 4 Bar Rear Suspension system (Training 2024).
 
-![Car suspension](https://www.bremarauto.com/images/portfolio/4bar-3.gif)
+![Car suspension](https://bremarauto.com/wp-content/uploads/2024/09/4bar-3-1-1024x410.gif)
 
 _Ride and Roll Animations_ (Training 2024).
 
 Followed by modeling the rest of the car and analyzing the suspension under varying condition such as cornering and taking a ramp (Training 2024).
 
-![Car moving](https://www.bremarauto.com/images/portfolio/4bar-5.gif)
+![Car moving](https://bremarauto.com/wp-content/uploads/2024/09/4bar-5.gif)
 
 _Low Speed Ramp Animation_ (Training 2024).
 
