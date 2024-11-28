@@ -14,7 +14,7 @@ This example shows the before and after CGI is used on an actor.
 
 National Film Institute. (n.d.). Special effects in movies. Retrieved November 18, 2024, from https://www.nfi.edu/special-effects-in-movies/
 
-![Model car suspension](https://www.bremarauto.com/images/portfolio/4bar-4.gif)
+![Model car suspension](https://bremarauto.com/wp-content/uploads/2024/09/4bar-4.gif)
 
 This example is a high speed turn animation to analysis the stress on a suspension system.
 
